@@ -1,5 +1,5 @@
 {
-  "lastUpdateDateTime": "/Date(1797157966000-0800)/",
+  "lastUpdateDateTime": "/Date(1797244513000-0800)/",
   "games": [
     {
       "name": "The Lucky Spot!",
@@ -32,14 +32,14 @@
         {
           "value": 40.0,
           "odds": 2998.0,
-          "numberOfPrizesPending": 2132,
+          "numberOfPrizesPending": 2131,
           "totalNumberOfPrizes": 10275,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 240.0,
-          "numberOfPrizesPending": 28731,
+          "numberOfPrizesPending": 28730,
           "totalNumberOfPrizes": 128363,
           "type": "Cash Prize"
         },
@@ -53,7 +53,7 @@
         {
           "value": 10.0,
           "odds": 120.0,
-          "numberOfPrizesPending": 59594,
+          "numberOfPrizesPending": 59593,
           "totalNumberOfPrizes": 256726,
           "type": "Cash Prize"
         },
@@ -74,14 +74,14 @@
         {
           "value": 2.0,
           "odds": 17.0,
-          "numberOfPrizesPending": 485124,
+          "numberOfPrizesPending": 485123,
           "totalNumberOfPrizes": 1797082,
           "type": "Cash Prize"
         },
         {
           "value": 1.0,
           "odds": 11.0,
-          "numberOfPrizesPending": 792163,
+          "numberOfPrizesPending": 792157,
           "totalNumberOfPrizes": 2823986,
           "type": "Free Ticket"
         }
@@ -160,7 +160,7 @@
         {
           "value": 100.0,
           "odds": 40.0,
-          "numberOfPrizesPending": 286786,
+          "numberOfPrizesPending": 286785,
           "totalNumberOfPrizes": 829444,
           "type": "Cash Prize"
         },
@@ -232,7 +232,7 @@
         {
           "value": 50.0,
           "odds": 91.0,
-          "numberOfPrizesPending": 55017,
+          "numberOfPrizesPending": 55016,
           "totalNumberOfPrizes": 203517,
           "type": "Cash Prize"
         },
@@ -253,21 +253,21 @@
         {
           "value": 15.0,
           "odds": 33.0,
-          "numberOfPrizesPending": 151133,
+          "numberOfPrizesPending": 151132,
           "totalNumberOfPrizes": 552514,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 18.0,
-          "numberOfPrizesPending": 280432,
+          "numberOfPrizesPending": 280429,
           "totalNumberOfPrizes": 1013357,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 13.0,
-          "numberOfPrizesPending": 405905,
+          "numberOfPrizesPending": 405898,
           "totalNumberOfPrizes": 1381710,
           "type": "Free Ticket"
         }
@@ -360,229 +360,15 @@
         {
           "value": 25.0,
           "odds": 9.0,
-          "numberOfPrizesPending": 129619,
+          "numberOfPrizesPending": 129616,
           "totalNumberOfPrizes": 2482336,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 8.0,
-          "numberOfPrizesPending": 182697,
+          "numberOfPrizesPending": 182694,
           "totalNumberOfPrizes": 3108400,
-          "type": "Free Ticket"
-        }
-      ]
-    },
-    {
-      "name": "Bingo Extra",
-      "gameNumber": 1657,
-      "price": 3,
-      "productPage": "/scratchers/$3/bingo-extra-1657",
-      "winningOddsText": "3.61",
-      "prizeTiers": [
-        {
-          "value": 20000.0,
-          "odds": 607166.0,
-          "numberOfPrizesPending": 7,
-          "totalNumberOfPrizes": 50,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 1000.0,
-          "odds": 291907.0,
-          "numberOfPrizesPending": 10,
-          "totalNumberOfPrizes": 104,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 500.0,
-          "odds": 58381.0,
-          "numberOfPrizesPending": 55,
-          "totalNumberOfPrizes": 520,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 100.0,
-          "odds": 1094.0,
-          "numberOfPrizesPending": 2641,
-          "totalNumberOfPrizes": 27760,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 50.0,
-          "odds": 631.0,
-          "numberOfPrizesPending": 4644,
-          "totalNumberOfPrizes": 48109,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 40.0,
-          "odds": 413.0,
-          "numberOfPrizesPending": 5780,
-          "totalNumberOfPrizes": 73438,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 30.0,
-          "odds": 333.0,
-          "numberOfPrizesPending": 7719,
-          "totalNumberOfPrizes": 91083,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 25.0,
-          "odds": 193.0,
-          "numberOfPrizesPending": 13269,
-          "totalNumberOfPrizes": 157067,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 20.0,
-          "odds": 125.0,
-          "numberOfPrizesPending": 24270,
-          "totalNumberOfPrizes": 242851,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 15.0,
-          "odds": 125.0,
-          "numberOfPrizesPending": 22359,
-          "totalNumberOfPrizes": 242924,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 10.0,
-          "odds": 125.0,
-          "numberOfPrizesPending": 28764,
-          "totalNumberOfPrizes": 242849,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 9.0,
-          "odds": 100.0,
-          "numberOfPrizesPending": 28836,
-          "totalNumberOfPrizes": 303583,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 8.0,
-          "odds": 56.0,
-          "numberOfPrizesPending": 60462,
-          "totalNumberOfPrizes": 546434,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 5.0,
-          "odds": 17.0,
-          "numberOfPrizesPending": 224869,
-          "totalNumberOfPrizes": 1760705,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 4.0,
-          "odds": 14.0,
-          "numberOfPrizesPending": 286394,
-          "totalNumberOfPrizes": 2246545,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 3.0,
-          "odds": 12.0,
-          "numberOfPrizesPending": 330715,
-          "totalNumberOfPrizes": 2428664,
-          "type": "Free Ticket"
-        }
-      ]
-    },
-    {
-      "name": "Tic Tac Toe Bonus",
-      "gameNumber": 1658,
-      "price": 5,
-      "productPage": "/scratchers/$5/tic-tac-toe-bonus-1658",
-      "winningOddsText": "3.76",
-      "prizeTiers": [
-        {
-          "value": 250000.0,
-          "odds": 1204777.0,
-          "numberOfPrizesPending": 8,
-          "totalNumberOfPrizes": 14,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 10000.0,
-          "odds": 602389.0,
-          "numberOfPrizesPending": 15,
-          "totalNumberOfPrizes": 28,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 1000.0,
-          "odds": 13302.0,
-          "numberOfPrizesPending": 719,
-          "totalNumberOfPrizes": 1268,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 500.0,
-          "odds": 3003.0,
-          "numberOfPrizesPending": 3096,
-          "totalNumberOfPrizes": 5617,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 100.0,
-          "odds": 401.0,
-          "numberOfPrizesPending": 23128,
-          "totalNumberOfPrizes": 42069,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 50.0,
-          "odds": 219.0,
-          "numberOfPrizesPending": 42806,
-          "totalNumberOfPrizes": 77012,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 30.0,
-          "odds": 92.0,
-          "numberOfPrizesPending": 101011,
-          "totalNumberOfPrizes": 182722,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 20.0,
-          "odds": 40.0,
-          "numberOfPrizesPending": 233809,
-          "totalNumberOfPrizes": 421794,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 15.0,
-          "odds": 33.0,
-          "numberOfPrizesPending": 282971,
-          "totalNumberOfPrizes": 506040,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 10.0,
-          "odds": 18.0,
-          "numberOfPrizesPending": 521351,
-          "totalNumberOfPrizes": 927384,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 6.0,
-          "odds": 16.0,
-          "numberOfPrizesPending": 601165,
-          "totalNumberOfPrizes": 1054180,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 5.0,
-          "odds": 13.0,
-          "numberOfPrizesPending": 722219,
-          "totalNumberOfPrizes": 1265016,
           "type": "Free Ticket"
         }
       ]
@@ -639,7 +425,7 @@
         {
           "value": 200.0,
           "odds": 530.0,
-          "numberOfPrizesPending": 3336,
+          "numberOfPrizesPending": 3335,
           "totalNumberOfPrizes": 139093,
           "type": "Cash Prize"
         },
@@ -653,7 +439,7 @@
         {
           "value": 60.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 17556,
+          "numberOfPrizesPending": 17555,
           "totalNumberOfPrizes": 739650,
           "type": "Cash Prize"
         },
@@ -667,14 +453,14 @@
         {
           "value": 20.0,
           "odds": 12.0,
-          "numberOfPrizesPending": 143497,
+          "numberOfPrizesPending": 143495,
           "totalNumberOfPrizes": 5902036,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 6.0,
-          "numberOfPrizesPending": 455496,
+          "numberOfPrizesPending": 455480,
           "totalNumberOfPrizes": 11804072,
           "type": "Free Ticket"
         }
@@ -753,14 +539,14 @@
         {
           "value": 80.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 194734,
+          "numberOfPrizesPending": 194731,
           "totalNumberOfPrizes": 2132781,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 5.0,
-          "numberOfPrizesPending": 406188,
+          "numberOfPrizesPending": 406178,
           "totalNumberOfPrizes": 4264665,
           "type": "Cash Prize"
         }
@@ -804,56 +590,56 @@
         {
           "value": 500.0,
           "odds": 461.0,
-          "numberOfPrizesPending": 15701,
+          "numberOfPrizesPending": 15697,
           "totalNumberOfPrizes": 39732,
           "type": "Cash Prize"
         },
         {
           "value": 250.0,
           "odds": 158.0,
-          "numberOfPrizesPending": 46192,
+          "numberOfPrizesPending": 46179,
           "totalNumberOfPrizes": 116106,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 40.0,
-          "numberOfPrizesPending": 182532,
+          "numberOfPrizesPending": 182491,
           "totalNumberOfPrizes": 458472,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 244234,
+          "numberOfPrizesPending": 244166,
           "totalNumberOfPrizes": 610825,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 243462,
+          "numberOfPrizesPending": 243399,
           "totalNumberOfPrizes": 610825,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 243836,
+          "numberOfPrizesPending": 243777,
           "totalNumberOfPrizes": 610825,
           "type": "Cash Prize"
         },
         {
           "value": 25.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 243918,
+          "numberOfPrizesPending": 243843,
           "totalNumberOfPrizes": 610825,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 6.0,
-          "numberOfPrizesPending": 1220823,
+          "numberOfPrizesPending": 1220496,
           "totalNumberOfPrizes": 3054125,
           "type": "Cash Prize"
         }
@@ -897,56 +683,56 @@
         {
           "value": 50.0,
           "odds": 2571.0,
-          "numberOfPrizesPending": 4153,
+          "numberOfPrizesPending": 4151,
           "totalNumberOfPrizes": 8734,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 200.0,
-          "numberOfPrizesPending": 53374,
+          "numberOfPrizesPending": 53365,
           "totalNumberOfPrizes": 112215,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 250.0,
-          "numberOfPrizesPending": 44088,
+          "numberOfPrizesPending": 44081,
           "totalNumberOfPrizes": 89857,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 167.0,
-          "numberOfPrizesPending": 65710,
+          "numberOfPrizesPending": 65702,
           "totalNumberOfPrizes": 134749,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 45.0,
-          "numberOfPrizesPending": 241747,
+          "numberOfPrizesPending": 241716,
           "totalNumberOfPrizes": 493746,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 28.0,
-          "numberOfPrizesPending": 403089,
+          "numberOfPrizesPending": 403035,
           "totalNumberOfPrizes": 808116,
           "type": "Cash Prize"
         },
         {
           "value": 4.0,
           "odds": 14.0,
-          "numberOfPrizesPending": 784232,
+          "numberOfPrizesPending": 784126,
           "totalNumberOfPrizes": 1571925,
           "type": "Cash Prize"
         },
         {
           "value": 2.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 1141018,
+          "numberOfPrizesPending": 1140870,
           "totalNumberOfPrizes": 2245190,
           "type": "Free Ticket"
         }
@@ -997,42 +783,42 @@
         {
           "value": 25.0,
           "odds": 203.0,
-          "numberOfPrizesPending": 18440,
+          "numberOfPrizesPending": 18439,
           "totalNumberOfPrizes": 232825,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 45978,
+          "numberOfPrizesPending": 45975,
           "totalNumberOfPrizes": 473353,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 39642,
+          "numberOfPrizesPending": 39637,
           "totalNumberOfPrizes": 473233,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 31.0,
-          "numberOfPrizesPending": 157612,
+          "numberOfPrizesPending": 157594,
           "totalNumberOfPrizes": 1514894,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 9.0,
-          "numberOfPrizesPending": 585833,
+          "numberOfPrizesPending": 585752,
           "totalNumberOfPrizes": 5017573,
           "type": "Cash Prize"
         },
         {
           "value": 3.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 627080,
+          "numberOfPrizesPending": 626999,
           "totalNumberOfPrizes": 4733530,
           "type": "Free Ticket"
         }
@@ -1062,56 +848,56 @@
         {
           "value": 500.0,
           "odds": 250.0,
-          "numberOfPrizesPending": 30735,
+          "numberOfPrizesPending": 30730,
           "totalNumberOfPrizes": 72952,
           "type": "Cash Prize"
         },
         {
           "value": 250.0,
           "odds": 355.0,
-          "numberOfPrizesPending": 21644,
+          "numberOfPrizesPending": 21636,
           "totalNumberOfPrizes": 51300,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 89.0,
-          "numberOfPrizesPending": 86323,
+          "numberOfPrizesPending": 86289,
           "totalNumberOfPrizes": 205023,
           "type": "Cash Prize"
         },
         {
           "value": 75.0,
           "odds": 60.0,
-          "numberOfPrizesPending": 128244,
+          "numberOfPrizesPending": 128206,
           "totalNumberOfPrizes": 303827,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 256307,
+          "numberOfPrizesPending": 256243,
           "totalNumberOfPrizes": 607481,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 15.0,
-          "numberOfPrizesPending": 512521,
+          "numberOfPrizesPending": 512391,
           "totalNumberOfPrizes": 1214962,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 15.0,
-          "numberOfPrizesPending": 515812,
+          "numberOfPrizesPending": 515680,
           "totalNumberOfPrizes": 1214962,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 778865,
+          "numberOfPrizesPending": 778634,
           "totalNumberOfPrizes": 1822443,
           "type": "Free Ticket"
         }
@@ -1211,7 +997,7 @@
         {
           "value": 50.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 102146,
+          "numberOfPrizesPending": 102145,
           "totalNumberOfPrizes": 402908,
           "type": "Cash Prize"
         },
@@ -1232,7 +1018,7 @@
         {
           "value": 20.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 314220,
+          "numberOfPrizesPending": 314219,
           "totalNumberOfPrizes": 1208724,
           "type": "Free Ticket"
         }
@@ -1255,63 +1041,63 @@
         {
           "value": 100.0,
           "odds": 16069.0,
-          "numberOfPrizesPending": 570,
+          "numberOfPrizesPending": 568,
           "totalNumberOfPrizes": 2762,
           "type": "Cash Prize"
         },
         {
           "value": 88.0,
           "odds": 7477.0,
-          "numberOfPrizesPending": 1184,
+          "numberOfPrizesPending": 1182,
           "totalNumberOfPrizes": 5936,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 960.0,
-          "numberOfPrizesPending": 9465,
+          "numberOfPrizesPending": 9452,
           "totalNumberOfPrizes": 46236,
           "type": "Cash Prize"
         },
         {
           "value": 18.0,
           "odds": 240.0,
-          "numberOfPrizesPending": 39011,
+          "numberOfPrizesPending": 38968,
           "totalNumberOfPrizes": 184932,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 120.0,
-          "numberOfPrizesPending": 80000,
+          "numberOfPrizesPending": 79920,
           "totalNumberOfPrizes": 369864,
           "type": "Cash Prize"
         },
         {
           "value": 8.0,
           "odds": 60.0,
-          "numberOfPrizesPending": 163596,
+          "numberOfPrizesPending": 163452,
           "totalNumberOfPrizes": 739728,
           "type": "Cash Prize"
         },
         {
           "value": 4.0,
           "odds": 48.0,
-          "numberOfPrizesPending": 214481,
+          "numberOfPrizesPending": 214293,
           "totalNumberOfPrizes": 924660,
           "type": "Cash Prize"
         },
         {
           "value": 2.0,
           "odds": 16.0,
-          "numberOfPrizesPending": 679850,
+          "numberOfPrizesPending": 679251,
           "totalNumberOfPrizes": 2773980,
           "type": "Cash Prize"
         },
         {
           "value": 1.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 1189293,
+          "numberOfPrizesPending": 1188299,
           "totalNumberOfPrizes": 4623300,
           "type": "Free Ticket"
         }
@@ -1341,56 +1127,56 @@
         {
           "value": 500.0,
           "odds": 250.0,
-          "numberOfPrizesPending": 21807,
+          "numberOfPrizesPending": 21803,
           "totalNumberOfPrizes": 60796,
           "type": "Cash Prize"
         },
         {
           "value": 250.0,
           "odds": 355.0,
-          "numberOfPrizesPending": 15459,
+          "numberOfPrizesPending": 15456,
           "totalNumberOfPrizes": 42851,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 89.0,
-          "numberOfPrizesPending": 61416,
+          "numberOfPrizesPending": 61412,
           "totalNumberOfPrizes": 170820,
           "type": "Cash Prize"
         },
         {
           "value": 75.0,
           "odds": 60.0,
-          "numberOfPrizesPending": 91097,
+          "numberOfPrizesPending": 91088,
           "totalNumberOfPrizes": 253170,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 183070,
+          "numberOfPrizesPending": 183052,
           "totalNumberOfPrizes": 506441,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 15.0,
-          "numberOfPrizesPending": 366157,
+          "numberOfPrizesPending": 366119,
           "totalNumberOfPrizes": 1012882,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 15.0,
-          "numberOfPrizesPending": 368377,
+          "numberOfPrizesPending": 368348,
           "totalNumberOfPrizes": 1012882,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 558182,
+          "numberOfPrizesPending": 558136,
           "totalNumberOfPrizes": 1519323,
           "type": "Free Ticket"
         }
@@ -1434,181 +1220,58 @@
         {
           "value": 100.0,
           "odds": 342.0,
-          "numberOfPrizesPending": 10471,
+          "numberOfPrizesPending": 10470,
           "totalNumberOfPrizes": 53223,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 199.0,
-          "numberOfPrizesPending": 18088,
+          "numberOfPrizesPending": 18087,
           "totalNumberOfPrizes": 91545,
           "type": "Cash Prize"
         },
         {
           "value": 25.0,
           "odds": 92.0,
-          "numberOfPrizesPending": 39689,
+          "numberOfPrizesPending": 39688,
           "totalNumberOfPrizes": 197221,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 40.0,
-          "numberOfPrizesPending": 90461,
+          "numberOfPrizesPending": 90454,
           "totalNumberOfPrizes": 455482,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 33.0,
-          "numberOfPrizesPending": 109831,
+          "numberOfPrizesPending": 109821,
           "totalNumberOfPrizes": 546211,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 18.0,
-          "numberOfPrizesPending": 208565,
+          "numberOfPrizesPending": 208545,
           "totalNumberOfPrizes": 1002199,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 13.0,
-          "numberOfPrizesPending": 293930,
+          "numberOfPrizesPending": 293902,
           "totalNumberOfPrizes": 1366446,
           "type": "Free Ticket"
         },
         {
           "value": 5.0,
           "odds": 16.0,
-          "numberOfPrizesPending": 240775,
+          "numberOfPrizesPending": 240752,
           "totalNumberOfPrizes": 1139530,
           "type": "Cash Prize"
-        }
-      ]
-    },
-    {
-      "name": "$50 or $100!",
-      "gameNumber": 1681,
-      "price": 10,
-      "productPage": "/scratchers/$10/$50-or-$100-1681",
-      "winningOddsText": "8.13",
-      "prizeTiers": [
-        {
-          "value": 100.0,
-          "odds": 44.0,
-          "numberOfPrizesPending": 47677,
-          "totalNumberOfPrizes": 282617,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 50.0,
-          "odds": 10.0,
-          "numberOfPrizesPending": 210009,
-          "totalNumberOfPrizes": 1229600,
-          "type": "Cash Prize"
-        }
-      ]
-    },
-    {
-      "name": "Instant Prize Crossword",
-      "gameNumber": 1682,
-      "price": 20,
-      "productPage": "/scratchers/$20/instant-prize-crossword-1682",
-      "winningOddsText": "3.10",
-      "prizeTiers": [
-        {
-          "value": 2000000.0,
-          "odds": 1225828.0,
-          "numberOfPrizesPending": 0,
-          "totalNumberOfPrizes": 15,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 25000.0,
-          "odds": 574607.0,
-          "numberOfPrizesPending": 2,
-          "totalNumberOfPrizes": 32,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 10000.0,
-          "odds": 574607.0,
-          "numberOfPrizesPending": 1,
-          "totalNumberOfPrizes": 32,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 5000.0,
-          "odds": 115644.0,
-          "numberOfPrizesPending": 8,
-          "totalNumberOfPrizes": 159,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 2000.0,
-          "odds": 3963.0,
-          "numberOfPrizesPending": 164,
-          "totalNumberOfPrizes": 4640,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 1000.0,
-          "odds": 1488.0,
-          "numberOfPrizesPending": 382,
-          "totalNumberOfPrizes": 12358,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 500.0,
-          "odds": 569.0,
-          "numberOfPrizesPending": 815,
-          "totalNumberOfPrizes": 32337,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 250.0,
-          "odds": 397.0,
-          "numberOfPrizesPending": 1203,
-          "totalNumberOfPrizes": 46292,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 200.0,
-          "odds": 183.0,
-          "numberOfPrizesPending": 2506,
-          "totalNumberOfPrizes": 100486,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 100.0,
-          "odds": 40.0,
-          "numberOfPrizesPending": 11576,
-          "totalNumberOfPrizes": 458548,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 50.0,
-          "odds": 21.0,
-          "numberOfPrizesPending": 23821,
-          "totalNumberOfPrizes": 857951,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 25.0,
-          "odds": 9.0,
-          "numberOfPrizesPending": 56810,
-          "totalNumberOfPrizes": 1961582,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 20.0,
-          "odds": 8.0,
-          "numberOfPrizesPending": 87476,
-          "totalNumberOfPrizes": 2451656,
-          "type": "Free Ticket"
         }
       ]
     },
@@ -1643,143 +1306,57 @@
         {
           "value": 100.0,
           "odds": 801.0,
-          "numberOfPrizesPending": 2322,
+          "numberOfPrizesPending": 2321,
           "totalNumberOfPrizes": 27800,
           "type": "Cash Prize"
         },
         {
           "value": 75.0,
           "odds": 600.0,
-          "numberOfPrizesPending": 2965,
+          "numberOfPrizesPending": 2964,
           "totalNumberOfPrizes": 37133,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 286.0,
-          "numberOfPrizesPending": 6233,
+          "numberOfPrizesPending": 6229,
           "totalNumberOfPrizes": 77921,
           "type": "Cash Prize"
         },
         {
           "value": 25.0,
           "odds": 125.0,
-          "numberOfPrizesPending": 14607,
+          "numberOfPrizesPending": 14602,
           "totalNumberOfPrizes": 178004,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 23148,
+          "numberOfPrizesPending": 23138,
           "totalNumberOfPrizes": 222615,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 50.0,
-          "numberOfPrizesPending": 40900,
+          "numberOfPrizesPending": 40876,
           "totalNumberOfPrizes": 445230,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 8.0,
-          "numberOfPrizesPending": 283899,
+          "numberOfPrizesPending": 283780,
           "totalNumberOfPrizes": 2671380,
           "type": "Cash Prize"
         },
         {
           "value": 3.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 274052,
+          "numberOfPrizesPending": 273963,
           "totalNumberOfPrizes": 2226150,
-          "type": "Free Ticket"
-        }
-      ]
-    },
-    {
-      "name": "Feeling Lucky",
-      "gameNumber": 1685,
-      "price": 5,
-      "productPage": "/scratchers/$5/feeling-lucky-1685",
-      "winningOddsText": "4.77",
-      "prizeTiers": [
-        {
-          "value": 250000.0,
-          "odds": 1219027.0,
-          "numberOfPrizesPending": 0,
-          "totalNumberOfPrizes": 12,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 10000.0,
-          "odds": 585133.0,
-          "numberOfPrizesPending": 7,
-          "totalNumberOfPrizes": 25,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 1000.0,
-          "odds": 13482.0,
-          "numberOfPrizesPending": 212,
-          "totalNumberOfPrizes": 1085,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 500.0,
-          "odds": 2998.0,
-          "numberOfPrizesPending": 944,
-          "totalNumberOfPrizes": 4879,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 100.0,
-          "odds": 399.0,
-          "numberOfPrizesPending": 7355,
-          "totalNumberOfPrizes": 36636,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 50.0,
-          "odds": 91.0,
-          "numberOfPrizesPending": 32441,
-          "totalNumberOfPrizes": 161459,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 30.0,
-          "odds": 92.0,
-          "numberOfPrizesPending": 31804,
-          "totalNumberOfPrizes": 158267,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 20.0,
-          "odds": 40.0,
-          "numberOfPrizesPending": 75500,
-          "totalNumberOfPrizes": 365746,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 15.0,
-          "odds": 33.0,
-          "numberOfPrizesPending": 92505,
-          "totalNumberOfPrizes": 438756,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 10.0,
-          "odds": 18.0,
-          "numberOfPrizesPending": 170583,
-          "totalNumberOfPrizes": 804622,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 5.0,
-          "odds": 13.0,
-          "numberOfPrizesPending": 255037,
-          "totalNumberOfPrizes": 1097124,
           "type": "Free Ticket"
         }
       ]
@@ -1836,42 +1413,42 @@
         {
           "value": 100.0,
           "odds": 82.0,
-          "numberOfPrizesPending": 25581,
+          "numberOfPrizesPending": 25579,
           "totalNumberOfPrizes": 207440,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 21661,
+          "numberOfPrizesPending": 21660,
           "totalNumberOfPrizes": 170496,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 21876,
+          "numberOfPrizesPending": 21874,
           "totalNumberOfPrizes": 170517,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 11.0,
-          "numberOfPrizesPending": 194617,
+          "numberOfPrizesPending": 194610,
           "totalNumberOfPrizes": 1531602,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 25.0,
-          "numberOfPrizesPending": 85534,
+          "numberOfPrizesPending": 85529,
           "totalNumberOfPrizes": 681376,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 7.0,
-          "numberOfPrizesPending": 330779,
+          "numberOfPrizesPending": 330762,
           "totalNumberOfPrizes": 2383073,
           "type": "Free Ticket"
         }
@@ -1887,14 +1464,14 @@
         {
           "value": 200.0,
           "odds": 38.0,
-          "numberOfPrizesPending": 59903,
+          "numberOfPrizesPending": 59891,
           "totalNumberOfPrizes": 424075,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 229068,
+          "numberOfPrizesPending": 229010,
           "totalNumberOfPrizes": 1630899,
           "type": "Cash Prize"
         }
@@ -1945,84 +1522,84 @@
         {
           "value": 200.0,
           "odds": 1592.0,
-          "numberOfPrizesPending": 1896,
+          "numberOfPrizesPending": 1895,
           "totalNumberOfPrizes": 23593,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 601.0,
-          "numberOfPrizesPending": 5713,
+          "numberOfPrizesPending": 5711,
           "totalNumberOfPrizes": 62532,
           "type": "Cash Prize"
         },
         {
           "value": 75.0,
           "odds": 593.0,
-          "numberOfPrizesPending": 5089,
+          "numberOfPrizesPending": 5088,
           "totalNumberOfPrizes": 63301,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 437.0,
-          "numberOfPrizesPending": 8052,
+          "numberOfPrizesPending": 8050,
           "totalNumberOfPrizes": 86039,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 367.0,
-          "numberOfPrizesPending": 8792,
+          "numberOfPrizesPending": 8788,
           "totalNumberOfPrizes": 102402,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 199.0,
-          "numberOfPrizesPending": 16792,
+          "numberOfPrizesPending": 16787,
           "totalNumberOfPrizes": 188880,
           "type": "Cash Prize"
         },
         {
           "value": 25.0,
           "odds": 198.0,
-          "numberOfPrizesPending": 17554,
+          "numberOfPrizesPending": 17549,
           "totalNumberOfPrizes": 189434,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 40.0,
-          "numberOfPrizesPending": 94979,
+          "numberOfPrizesPending": 94958,
           "totalNumberOfPrizes": 939176,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 32.0,
-          "numberOfPrizesPending": 112381,
+          "numberOfPrizesPending": 112343,
           "totalNumberOfPrizes": 1174068,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 21.0,
-          "numberOfPrizesPending": 201761,
+          "numberOfPrizesPending": 201712,
           "totalNumberOfPrizes": 1760808,
           "type": "Cash Prize"
         },
         {
           "value": 6.0,
           "odds": 16.0,
-          "numberOfPrizesPending": 308850,
+          "numberOfPrizesPending": 308764,
           "totalNumberOfPrizes": 2347940,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 491839,
+          "numberOfPrizesPending": 491720,
           "totalNumberOfPrizes": 3756704,
           "type": "Free Ticket"
         }
@@ -2080,49 +1657,49 @@
         {
           "value": 500.0,
           "odds": 599.0,
-          "numberOfPrizesPending": 7056,
+          "numberOfPrizesPending": 7049,
           "totalNumberOfPrizes": 25350,
           "type": "Cash Prize"
         },
         {
           "value": 400.0,
           "odds": 600.0,
-          "numberOfPrizesPending": 6930,
+          "numberOfPrizesPending": 6920,
           "totalNumberOfPrizes": 25316,
           "type": "Cash Prize"
         },
         {
           "value": 200.0,
           "odds": 150.0,
-          "numberOfPrizesPending": 27879,
+          "numberOfPrizesPending": 27850,
           "totalNumberOfPrizes": 101195,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 23.0,
-          "numberOfPrizesPending": 184938,
+          "numberOfPrizesPending": 184732,
           "totalNumberOfPrizes": 668711,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 21.0,
-          "numberOfPrizesPending": 196710,
+          "numberOfPrizesPending": 196504,
           "totalNumberOfPrizes": 709360,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 423530,
+          "numberOfPrizesPending": 423082,
           "totalNumberOfPrizes": 1519571,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 6.0,
-          "numberOfPrizesPending": 705664,
+          "numberOfPrizesPending": 704921,
           "totalNumberOfPrizes": 2532720,
           "type": "Cash Prize"
         }
@@ -2159,56 +1736,56 @@
         {
           "value": 500.0,
           "odds": 2999.0,
-          "numberOfPrizesPending": 1858,
+          "numberOfPrizesPending": 1857,
           "totalNumberOfPrizes": 16040,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 334.0,
-          "numberOfPrizesPending": 17355,
+          "numberOfPrizesPending": 17352,
           "totalNumberOfPrizes": 144228,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 59914,
+          "numberOfPrizesPending": 59884,
           "totalNumberOfPrizes": 481008,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 40.0,
-          "numberOfPrizesPending": 152174,
+          "numberOfPrizesPending": 152083,
           "totalNumberOfPrizes": 1202618,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 27.0,
-          "numberOfPrizesPending": 232826,
+          "numberOfPrizesPending": 232708,
           "totalNumberOfPrizes": 1803722,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 20.0,
-          "numberOfPrizesPending": 313884,
+          "numberOfPrizesPending": 313709,
           "totalNumberOfPrizes": 2405181,
           "type": "Cash Prize"
         },
         {
           "value": 6.0,
           "odds": 16.0,
-          "numberOfPrizesPending": 421167,
+          "numberOfPrizesPending": 420949,
           "totalNumberOfPrizes": 3006400,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 11.0,
-          "numberOfPrizesPending": 609332,
+          "numberOfPrizesPending": 608990,
           "totalNumberOfPrizes": 4208960,
           "type": "Free Ticket"
         }
@@ -2252,70 +1829,70 @@
         {
           "value": 500.0,
           "odds": 1371.0,
-          "numberOfPrizesPending": 4793,
+          "numberOfPrizesPending": 4791,
           "totalNumberOfPrizes": 11953,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 89.0,
-          "numberOfPrizesPending": 73934,
+          "numberOfPrizesPending": 73929,
           "totalNumberOfPrizes": 184387,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 65746,
+          "numberOfPrizesPending": 65744,
           "totalNumberOfPrizes": 163931,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 66863,
+          "numberOfPrizesPending": 66859,
           "totalNumberOfPrizes": 163893,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 66588,
+          "numberOfPrizesPending": 66581,
           "totalNumberOfPrizes": 163955,
           "type": "Cash Prize"
         },
         {
           "value": 25.0,
           "odds": 50.0,
-          "numberOfPrizesPending": 132196,
+          "numberOfPrizesPending": 132187,
           "totalNumberOfPrizes": 328107,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 20.0,
-          "numberOfPrizesPending": 332564,
+          "numberOfPrizesPending": 332537,
           "totalNumberOfPrizes": 819216,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 671504,
+          "numberOfPrizesPending": 671458,
           "totalNumberOfPrizes": 1638250,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 25.0,
-          "numberOfPrizesPending": 271674,
+          "numberOfPrizesPending": 271653,
           "totalNumberOfPrizes": 655300,
           "type": "Free Ticket"
         },
         {
           "value": 10.0,
           "odds": 25.0,
-          "numberOfPrizesPending": 269396,
+          "numberOfPrizesPending": 269374,
           "totalNumberOfPrizes": 655118,
           "type": "Cash Prize"
         }
@@ -2359,137 +1936,58 @@
         {
           "value": 500.0,
           "odds": 461.0,
-          "numberOfPrizesPending": 7912,
+          "numberOfPrizesPending": 7895,
           "totalNumberOfPrizes": 39594,
           "type": "Cash Prize"
         },
         {
           "value": 250.0,
           "odds": 158.0,
-          "numberOfPrizesPending": 23197,
+          "numberOfPrizesPending": 23143,
           "totalNumberOfPrizes": 115535,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 40.0,
-          "numberOfPrizesPending": 92147,
+          "numberOfPrizesPending": 91936,
           "totalNumberOfPrizes": 456147,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 124335,
+          "numberOfPrizesPending": 124039,
           "totalNumberOfPrizes": 608307,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 121993,
+          "numberOfPrizesPending": 121696,
           "totalNumberOfPrizes": 608307,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 121752,
+          "numberOfPrizesPending": 121460,
           "totalNumberOfPrizes": 608307,
           "type": "Cash Prize"
         },
         {
           "value": 25.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 122059,
+          "numberOfPrizesPending": 121763,
           "totalNumberOfPrizes": 608307,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 6.0,
-          "numberOfPrizesPending": 611073,
+          "numberOfPrizesPending": 609524,
           "totalNumberOfPrizes": 3041535,
           "type": "Cash Prize"
-        }
-      ]
-    },
-    {
-      "name": "Winter Double Match",
-      "gameNumber": 1701,
-      "price": 2,
-      "productPage": "/scratchers/$2/winter-double-match-1701",
-      "winningOddsText": "4.27",
-      "prizeTiers": [
-        {
-          "value": 20000.0,
-          "odds": 608380.0,
-          "numberOfPrizesPending": 5,
-          "totalNumberOfPrizes": 20,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 1000.0,
-          "odds": 116996.0,
-          "numberOfPrizesPending": 27,
-          "totalNumberOfPrizes": 104,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 500.0,
-          "odds": 39894.0,
-          "numberOfPrizesPending": 49,
-          "totalNumberOfPrizes": 305,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 100.0,
-          "odds": 1203.0,
-          "numberOfPrizesPending": 1843,
-          "totalNumberOfPrizes": 10117,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 50.0,
-          "odds": 707.0,
-          "numberOfPrizesPending": 3137,
-          "totalNumberOfPrizes": 17222,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 20.0,
-          "odds": 83.0,
-          "numberOfPrizesPending": 31229,
-          "totalNumberOfPrizes": 146094,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 10.0,
-          "odds": 33.0,
-          "numberOfPrizesPending": 84451,
-          "totalNumberOfPrizes": 364862,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 5.0,
-          "odds": 25.0,
-          "numberOfPrizesPending": 115185,
-          "totalNumberOfPrizes": 486745,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 3.0,
-          "odds": 17.0,
-          "numberOfPrizesPending": 191087,
-          "totalNumberOfPrizes": 729989,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 2.0,
-          "odds": 11.0,
-          "numberOfPrizesPending": 311397,
-          "totalNumberOfPrizes": 1095084,
-          "type": "Free Ticket"
         }
       ]
     },
@@ -2510,49 +2008,49 @@
         {
           "value": 100.0,
           "odds": 400.0,
-          "numberOfPrizesPending": 3371,
+          "numberOfPrizesPending": 3370,
           "totalNumberOfPrizes": 57113,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 214.0,
-          "numberOfPrizesPending": 6348,
+          "numberOfPrizesPending": 6347,
           "totalNumberOfPrizes": 106536,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 133.0,
-          "numberOfPrizesPending": 10527,
+          "numberOfPrizesPending": 10525,
           "totalNumberOfPrizes": 171319,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 64.0,
-          "numberOfPrizesPending": 23728,
+          "numberOfPrizesPending": 23723,
           "totalNumberOfPrizes": 356774,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 40.0,
-          "numberOfPrizesPending": 38149,
+          "numberOfPrizesPending": 38144,
           "totalNumberOfPrizes": 570900,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 9.0,
-          "numberOfPrizesPending": 167705,
+          "numberOfPrizesPending": 167678,
           "totalNumberOfPrizes": 2426402,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 16.0,
-          "numberOfPrizesPending": 124582,
+          "numberOfPrizesPending": 124560,
           "totalNumberOfPrizes": 1427250,
           "type": "Free Ticket"
         }
@@ -2624,35 +2122,35 @@
         {
           "value": 50.0,
           "odds": 44.0,
-          "numberOfPrizesPending": 53209,
+          "numberOfPrizesPending": 53206,
           "totalNumberOfPrizes": 329657,
           "type": "Cash Prize"
         },
         {
           "value": 25.0,
           "odds": 36.0,
-          "numberOfPrizesPending": 68621,
+          "numberOfPrizesPending": 68613,
           "totalNumberOfPrizes": 402645,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 17.0,
-          "numberOfPrizesPending": 146485,
+          "numberOfPrizesPending": 146457,
           "totalNumberOfPrizes": 878322,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 254983,
+          "numberOfPrizesPending": 254953,
           "totalNumberOfPrizes": 1463870,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 17.0,
-          "numberOfPrizesPending": 161101,
+          "numberOfPrizesPending": 161086,
           "totalNumberOfPrizes": 878322,
           "type": "Free Ticket"
         }
@@ -2682,222 +2180,57 @@
         {
           "value": 500.0,
           "odds": 250.0,
-          "numberOfPrizesPending": 29341,
+          "numberOfPrizesPending": 29311,
           "totalNumberOfPrizes": 72202,
           "type": "Cash Prize"
         },
         {
           "value": 250.0,
           "odds": 355.0,
-          "numberOfPrizesPending": 20663,
+          "numberOfPrizesPending": 20638,
           "totalNumberOfPrizes": 50691,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 89.0,
-          "numberOfPrizesPending": 82767,
+          "numberOfPrizesPending": 82695,
           "totalNumberOfPrizes": 202623,
           "type": "Cash Prize"
         },
         {
           "value": 75.0,
           "odds": 60.0,
-          "numberOfPrizesPending": 122176,
+          "numberOfPrizesPending": 122075,
           "totalNumberOfPrizes": 300398,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 245529,
+          "numberOfPrizesPending": 245295,
           "totalNumberOfPrizes": 600501,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 15.0,
-          "numberOfPrizesPending": 493524,
+          "numberOfPrizesPending": 493078,
           "totalNumberOfPrizes": 1201226,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 15.0,
-          "numberOfPrizesPending": 494600,
+          "numberOfPrizesPending": 494196,
           "totalNumberOfPrizes": 1201058,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 748453,
+          "numberOfPrizesPending": 747825,
           "totalNumberOfPrizes": 1801671,
-          "type": "Free Ticket"
-        }
-      ]
-    },
-    {
-      "name": "Year of the Horse",
-      "gameNumber": 1706,
-      "price": 1,
-      "productPage": "/scratchers/$1/year-of-the-horse-1706",
-      "winningOddsText": "4.59",
-      "prizeTiers": [
-        {
-          "value": 888.0,
-          "odds": 479087.0,
-          "numberOfPrizesPending": 0,
-          "totalNumberOfPrizes": 41,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 100.0,
-          "odds": 15905.0,
-          "numberOfPrizesPending": 157,
-          "totalNumberOfPrizes": 1235,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 88.0,
-          "odds": 7483.0,
-          "numberOfPrizesPending": 343,
-          "totalNumberOfPrizes": 2625,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 30.0,
-          "odds": 959.0,
-          "numberOfPrizesPending": 3078,
-          "totalNumberOfPrizes": 20481,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 18.0,
-          "odds": 240.0,
-          "numberOfPrizesPending": 13398,
-          "totalNumberOfPrizes": 81844,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 10.0,
-          "odds": 120.0,
-          "numberOfPrizesPending": 27872,
-          "totalNumberOfPrizes": 163688,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 8.0,
-          "odds": 60.0,
-          "numberOfPrizesPending": 58406,
-          "totalNumberOfPrizes": 327319,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 4.0,
-          "odds": 48.0,
-          "numberOfPrizesPending": 81371,
-          "totalNumberOfPrizes": 409274,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 2.0,
-          "odds": 16.0,
-          "numberOfPrizesPending": 265975,
-          "totalNumberOfPrizes": 1227780,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 1.0,
-          "odds": 10.0,
-          "numberOfPrizesPending": 468823,
-          "totalNumberOfPrizes": 2046100,
-          "type": "Free Ticket"
-        }
-      ]
-    },
-    {
-      "name": "Tic Tac Toe Craze",
-      "gameNumber": 1707,
-      "price": 2,
-      "productPage": "/scratchers/$2/tic-tac-toe-craze-1707",
-      "winningOddsText": "4.24",
-      "prizeTiers": [
-        {
-          "value": 20000.0,
-          "odds": 603087.0,
-          "numberOfPrizesPending": 4,
-          "totalNumberOfPrizes": 15,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 1000.0,
-          "odds": 117484.0,
-          "numberOfPrizesPending": 23,
-          "totalNumberOfPrizes": 77,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 500.0,
-          "odds": 38825.0,
-          "numberOfPrizesPending": 45,
-          "totalNumberOfPrizes": 233,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 100.0,
-          "odds": 2995.0,
-          "numberOfPrizesPending": 507,
-          "totalNumberOfPrizes": 3020,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 75.0,
-          "odds": 1851.0,
-          "numberOfPrizesPending": 843,
-          "totalNumberOfPrizes": 4886,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 50.0,
-          "odds": 346.0,
-          "numberOfPrizesPending": 4598,
-          "totalNumberOfPrizes": 26170,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 20.0,
-          "odds": 100.0,
-          "numberOfPrizesPending": 17066,
-          "totalNumberOfPrizes": 90463,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 10.0,
-          "odds": 50.0,
-          "numberOfPrizesPending": 35948,
-          "totalNumberOfPrizes": 180926,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 5.0,
-          "odds": 24.0,
-          "numberOfPrizesPending": 81890,
-          "totalNumberOfPrizes": 380061,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 3.0,
-          "odds": 14.0,
-          "numberOfPrizesPending": 153775,
-          "totalNumberOfPrizes": 633047,
-          "type": "Cash Prize"
-        },
-        {
-          "value": 2.0,
-          "odds": 11.0,
-          "numberOfPrizesPending": 219916,
-          "totalNumberOfPrizes": 814167,
           "type": "Free Ticket"
         }
       ]
@@ -2947,49 +2280,49 @@
         {
           "value": 400.0,
           "odds": 4756.0,
-          "numberOfPrizesPending": 629,
+          "numberOfPrizesPending": 628,
           "totalNumberOfPrizes": 12222,
           "type": "Cash Prize"
         },
         {
           "value": 200.0,
           "odds": 531.0,
-          "numberOfPrizesPending": 5445,
+          "numberOfPrizesPending": 5424,
           "totalNumberOfPrizes": 109433,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 50.0,
-          "numberOfPrizesPending": 53674,
+          "numberOfPrizesPending": 53501,
           "totalNumberOfPrizes": 1173906,
           "type": "Cash Prize"
         },
         {
           "value": 60.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 28577,
+          "numberOfPrizesPending": 28503,
           "totalNumberOfPrizes": 583475,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 63.0,
-          "numberOfPrizesPending": 45444,
+          "numberOfPrizesPending": 45335,
           "totalNumberOfPrizes": 929298,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 12.0,
-          "numberOfPrizesPending": 231421,
+          "numberOfPrizesPending": 230791,
           "totalNumberOfPrizes": 4650240,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 6.0,
-          "numberOfPrizesPending": 596992,
+          "numberOfPrizesPending": 595791,
           "totalNumberOfPrizes": 9300480,
           "type": "Free Ticket"
         }
@@ -3033,7 +2366,7 @@
         {
           "value": 500.0,
           "odds": 150.0,
-          "numberOfPrizesPending": 35878,
+          "numberOfPrizesPending": 35877,
           "totalNumberOfPrizes": 101397,
           "type": "Cash Prize"
         },
@@ -3047,28 +2380,28 @@
         {
           "value": 50.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 180964,
+          "numberOfPrizesPending": 180963,
           "totalNumberOfPrizes": 507032,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 181145,
+          "numberOfPrizesPending": 181142,
           "totalNumberOfPrizes": 507032,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 15.0,
-          "numberOfPrizesPending": 364352,
+          "numberOfPrizesPending": 364345,
           "totalNumberOfPrizes": 1014064,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 8.0,
-          "numberOfPrizesPending": 734733,
+          "numberOfPrizesPending": 734724,
           "totalNumberOfPrizes": 2028128,
           "type": "Free Ticket"
         }
@@ -3119,35 +2452,35 @@
         {
           "value": 20.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 27817,
+          "numberOfPrizesPending": 27816,
           "totalNumberOfPrizes": 91518,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 42.0,
-          "numberOfPrizesPending": 68388,
+          "numberOfPrizesPending": 68386,
           "totalNumberOfPrizes": 219458,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 26.0,
-          "numberOfPrizesPending": 107661,
+          "numberOfPrizesPending": 107655,
           "totalNumberOfPrizes": 347398,
           "type": "Cash Prize"
         },
         {
           "value": 4.0,
           "odds": 12.0,
-          "numberOfPrizesPending": 240693,
+          "numberOfPrizesPending": 240673,
           "totalNumberOfPrizes": 733070,
           "type": "Cash Prize"
         },
         {
           "value": 2.0,
           "odds": 12.0,
-          "numberOfPrizesPending": 243964,
+          "numberOfPrizesPending": 243942,
           "totalNumberOfPrizes": 732144,
           "type": "Free Ticket"
         }
@@ -3184,91 +2517,91 @@
         {
           "value": 100.0,
           "odds": 1090.0,
-          "numberOfPrizesPending": 10222,
+          "numberOfPrizesPending": 10190,
           "totalNumberOfPrizes": 27791,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 631.0,
-          "numberOfPrizesPending": 17765,
+          "numberOfPrizesPending": 17700,
           "totalNumberOfPrizes": 47998,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 414.0,
-          "numberOfPrizesPending": 26774,
+          "numberOfPrizesPending": 26680,
           "totalNumberOfPrizes": 73186,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 333.0,
-          "numberOfPrizesPending": 33417,
+          "numberOfPrizesPending": 33294,
           "totalNumberOfPrizes": 90902,
           "type": "Cash Prize"
         },
         {
           "value": 25.0,
           "odds": 194.0,
-          "numberOfPrizesPending": 58354,
+          "numberOfPrizesPending": 58159,
           "totalNumberOfPrizes": 156397,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 125.0,
-          "numberOfPrizesPending": 92556,
+          "numberOfPrizesPending": 92278,
           "totalNumberOfPrizes": 242264,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 125.0,
-          "numberOfPrizesPending": 91223,
+          "numberOfPrizesPending": 90952,
           "totalNumberOfPrizes": 242296,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 125.0,
-          "numberOfPrizesPending": 95424,
+          "numberOfPrizesPending": 95136,
           "totalNumberOfPrizes": 242447,
           "type": "Cash Prize"
         },
         {
           "value": 9.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 115030,
+          "numberOfPrizesPending": 114677,
           "totalNumberOfPrizes": 302875,
           "type": "Cash Prize"
         },
         {
           "value": 8.0,
           "odds": 56.0,
-          "numberOfPrizesPending": 215768,
+          "numberOfPrizesPending": 215094,
           "totalNumberOfPrizes": 545203,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 17.0,
-          "numberOfPrizesPending": 706238,
+          "numberOfPrizesPending": 704177,
           "totalNumberOfPrizes": 1756985,
           "type": "Cash Prize"
         },
         {
           "value": 4.0,
           "odds": 14.0,
-          "numberOfPrizesPending": 911449,
+          "numberOfPrizesPending": 908867,
           "totalNumberOfPrizes": 2241603,
           "type": "Cash Prize"
         },
         {
           "value": 3.0,
           "odds": 12.0,
-          "numberOfPrizesPending": 982715,
+          "numberOfPrizesPending": 979921,
           "totalNumberOfPrizes": 2423256,
           "type": "Free Ticket"
         }
@@ -3312,49 +2645,49 @@
         {
           "value": 100.0,
           "odds": 400.0,
-          "numberOfPrizesPending": 9311,
+          "numberOfPrizesPending": 9306,
           "totalNumberOfPrizes": 42729,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 200.0,
-          "numberOfPrizesPending": 19071,
+          "numberOfPrizesPending": 19052,
           "totalNumberOfPrizes": 85381,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 150.0,
-          "numberOfPrizesPending": 25453,
+          "numberOfPrizesPending": 25434,
           "totalNumberOfPrizes": 113808,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 40.0,
-          "numberOfPrizesPending": 96636,
+          "numberOfPrizesPending": 96547,
           "totalNumberOfPrizes": 426856,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 27.0,
-          "numberOfPrizesPending": 151402,
+          "numberOfPrizesPending": 151274,
           "totalNumberOfPrizes": 640358,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 15.0,
-          "numberOfPrizesPending": 283974,
+          "numberOfPrizesPending": 283722,
           "totalNumberOfPrizes": 1173743,
           "type": "Cash Prize"
         },
         {
           "value": 6.0,
           "odds": 13.0,
-          "numberOfPrizesPending": 330514,
+          "numberOfPrizesPending": 330235,
           "totalNumberOfPrizes": 1280568,
           "type": "Cash Prize"
         }
@@ -3398,70 +2731,70 @@
         {
           "value": 500.0,
           "odds": 1369.0,
-          "numberOfPrizesPending": 2943,
+          "numberOfPrizesPending": 2940,
           "totalNumberOfPrizes": 18520,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 89.0,
-          "numberOfPrizesPending": 46426,
+          "numberOfPrizesPending": 46393,
           "totalNumberOfPrizes": 285315,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 40805,
+          "numberOfPrizesPending": 40773,
           "totalNumberOfPrizes": 253924,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 40980,
+          "numberOfPrizesPending": 40935,
           "totalNumberOfPrizes": 253682,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 41611,
+          "numberOfPrizesPending": 41581,
           "totalNumberOfPrizes": 253775,
           "type": "Cash Prize"
         },
         {
           "value": 25.0,
           "odds": 50.0,
-          "numberOfPrizesPending": 83853,
+          "numberOfPrizesPending": 83790,
           "totalNumberOfPrizes": 507539,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 20.0,
-          "numberOfPrizesPending": 211271,
+          "numberOfPrizesPending": 211111,
           "totalNumberOfPrizes": 1267508,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 416704,
+          "numberOfPrizesPending": 416401,
           "totalNumberOfPrizes": 2536020,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 25.0,
-          "numberOfPrizesPending": 175424,
+          "numberOfPrizesPending": 175310,
           "totalNumberOfPrizes": 1014240,
           "type": "Free Ticket"
         },
         {
           "value": 10.0,
           "odds": 25.0,
-          "numberOfPrizesPending": 175949,
+          "numberOfPrizesPending": 175816,
           "totalNumberOfPrizes": 1014194,
           "type": "Cash Prize"
         }
@@ -3519,49 +2852,49 @@
         {
           "value": 500.0,
           "odds": 571.0,
-          "numberOfPrizesPending": 10039,
+          "numberOfPrizesPending": 10024,
           "totalNumberOfPrizes": 25488,
           "type": "Cash Prize"
         },
         {
           "value": 250.0,
           "odds": 400.0,
-          "numberOfPrizesPending": 14452,
+          "numberOfPrizesPending": 14437,
           "totalNumberOfPrizes": 36407,
           "type": "Cash Prize"
         },
         {
           "value": 200.0,
           "odds": 185.0,
-          "numberOfPrizesPending": 31107,
+          "numberOfPrizesPending": 31074,
           "totalNumberOfPrizes": 78774,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 40.0,
-          "numberOfPrizesPending": 144229,
+          "numberOfPrizesPending": 144089,
           "totalNumberOfPrizes": 363962,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 21.0,
-          "numberOfPrizesPending": 269179,
+          "numberOfPrizesPending": 268935,
           "totalNumberOfPrizes": 679182,
           "type": "Cash Prize"
         },
         {
           "value": 25.0,
           "odds": 9.0,
-          "numberOfPrizesPending": 622601,
+          "numberOfPrizesPending": 622011,
           "totalNumberOfPrizes": 1552668,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 8.0,
-          "numberOfPrizesPending": 782342,
+          "numberOfPrizesPending": 781595,
           "totalNumberOfPrizes": 1940688,
           "type": "Free Ticket"
         }
@@ -3598,42 +2931,42 @@
         {
           "value": 20.0,
           "odds": 400.0,
-          "numberOfPrizesPending": 9446,
+          "numberOfPrizesPending": 9444,
           "totalNumberOfPrizes": 50967,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 60.0,
-          "numberOfPrizesPending": 67605,
+          "numberOfPrizesPending": 67589,
           "totalNumberOfPrizes": 339620,
           "type": "Cash Prize"
         },
         {
           "value": 4.0,
           "odds": 48.0,
-          "numberOfPrizesPending": 89551,
+          "numberOfPrizesPending": 89527,
           "totalNumberOfPrizes": 424597,
           "type": "Cash Prize"
         },
         {
           "value": 3.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 141066,
+          "numberOfPrizesPending": 141032,
           "totalNumberOfPrizes": 679336,
           "type": "Cash Prize"
         },
         {
           "value": 2.0,
           "odds": 17.0,
-          "numberOfPrizesPending": 264776,
+          "numberOfPrizesPending": 264723,
           "totalNumberOfPrizes": 1188886,
           "type": "Cash Prize"
         },
         {
           "value": 1.0,
           "odds": 11.0,
-          "numberOfPrizesPending": 394144,
+          "numberOfPrizesPending": 394013,
           "totalNumberOfPrizes": 1783257,
           "type": "Free Ticket"
         }
@@ -3684,35 +3017,35 @@
         {
           "value": 20.0,
           "odds": 80.0,
-          "numberOfPrizesPending": 44637,
+          "numberOfPrizesPending": 44635,
           "totalNumberOfPrizes": 152267,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 33.0,
-          "numberOfPrizesPending": 109355,
+          "numberOfPrizesPending": 109350,
           "totalNumberOfPrizes": 365645,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 25.0,
-          "numberOfPrizesPending": 144586,
+          "numberOfPrizesPending": 144566,
           "totalNumberOfPrizes": 487452,
           "type": "Cash Prize"
         },
         {
           "value": 3.0,
           "odds": 17.0,
-          "numberOfPrizesPending": 223492,
+          "numberOfPrizesPending": 223470,
           "totalNumberOfPrizes": 731124,
           "type": "Cash Prize"
         },
         {
           "value": 2.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 383946,
+          "numberOfPrizesPending": 383887,
           "totalNumberOfPrizes": 1218540,
           "type": "Free Ticket"
         }
@@ -3749,63 +3082,63 @@
         {
           "value": 500.0,
           "odds": 3077.0,
-          "numberOfPrizesPending": 4182,
+          "numberOfPrizesPending": 4162,
           "totalNumberOfPrizes": 13862,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 600.0,
-          "numberOfPrizesPending": 21775,
+          "numberOfPrizesPending": 21628,
           "totalNumberOfPrizes": 71150,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 315.0,
-          "numberOfPrizesPending": 41738,
+          "numberOfPrizesPending": 41407,
           "totalNumberOfPrizes": 135546,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 200.0,
-          "numberOfPrizesPending": 65644,
+          "numberOfPrizesPending": 65228,
           "totalNumberOfPrizes": 213342,
           "type": "Cash Prize"
         },
         {
           "value": 25.0,
           "odds": 160.0,
-          "numberOfPrizesPending": 82044,
+          "numberOfPrizesPending": 81498,
           "totalNumberOfPrizes": 266915,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 40.0,
-          "numberOfPrizesPending": 332371,
+          "numberOfPrizesPending": 330197,
           "totalNumberOfPrizes": 1066570,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 21.0,
-          "numberOfPrizesPending": 628950,
+          "numberOfPrizesPending": 624900,
           "totalNumberOfPrizes": 2025976,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 12.0,
-          "numberOfPrizesPending": 1146119,
+          "numberOfPrizesPending": 1138613,
           "totalNumberOfPrizes": 3626455,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 11.0,
-          "numberOfPrizesPending": 1265348,
+          "numberOfPrizesPending": 1258146,
           "totalNumberOfPrizes": 3732722,
           "type": "Free Ticket"
         }
@@ -3856,42 +3189,42 @@
         {
           "value": 400.0,
           "odds": 80.0,
-          "numberOfPrizesPending": 89776,
+          "numberOfPrizesPending": 89620,
           "totalNumberOfPrizes": 191527,
           "type": "Cash Prize"
         },
         {
           "value": 200.0,
           "odds": 240.0,
-          "numberOfPrizesPending": 29919,
+          "numberOfPrizesPending": 29859,
           "totalNumberOfPrizes": 63758,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 36.0,
-          "numberOfPrizesPending": 197438,
+          "numberOfPrizesPending": 197017,
           "totalNumberOfPrizes": 420544,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 8.0,
-          "numberOfPrizesPending": 958893,
+          "numberOfPrizesPending": 956999,
           "totalNumberOfPrizes": 2039284,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 722629,
+          "numberOfPrizesPending": 721195,
           "totalNumberOfPrizes": 1529463,
           "type": "Free Ticket"
         },
         {
           "value": 40.0,
           "odds": 8.0,
-          "numberOfPrizesPending": 964448,
+          "numberOfPrizesPending": 962514,
           "totalNumberOfPrizes": 2039284,
           "type": "Cash Prize"
         }
@@ -3963,14 +3296,14 @@
         {
           "value": 45.0,
           "odds": 1606.0,
-          "numberOfPrizesPending": 1115,
+          "numberOfPrizesPending": 1114,
           "totalNumberOfPrizes": 7472,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 340.0,
-          "numberOfPrizesPending": 5710,
+          "numberOfPrizesPending": 5709,
           "totalNumberOfPrizes": 35308,
           "type": "Cash Prize"
         },
@@ -3984,35 +3317,35 @@
         {
           "value": 15.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 19713,
+          "numberOfPrizesPending": 19706,
           "totalNumberOfPrizes": 120000,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 33.0,
-          "numberOfPrizesPending": 59935,
+          "numberOfPrizesPending": 59928,
           "totalNumberOfPrizes": 360000,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 33.0,
-          "numberOfPrizesPending": 65494,
+          "numberOfPrizesPending": 65482,
           "totalNumberOfPrizes": 361582,
           "type": "Cash Prize"
         },
         {
           "value": 3.0,
           "odds": 17.0,
-          "numberOfPrizesPending": 142000,
+          "numberOfPrizesPending": 141968,
           "totalNumberOfPrizes": 719350,
           "type": "Cash Prize"
         },
         {
           "value": 2.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 241617,
+          "numberOfPrizesPending": 241566,
           "totalNumberOfPrizes": 1200000,
           "type": "Free Ticket"
         }
@@ -4063,77 +3396,77 @@
         {
           "value": 100.0,
           "odds": 1439.0,
-          "numberOfPrizesPending": 5408,
+          "numberOfPrizesPending": 5398,
           "totalNumberOfPrizes": 16682,
           "type": "Cash Prize"
         },
         {
           "value": 60.0,
           "odds": 1099.0,
-          "numberOfPrizesPending": 6718,
+          "numberOfPrizesPending": 6707,
           "totalNumberOfPrizes": 21836,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 362.0,
-          "numberOfPrizesPending": 20976,
+          "numberOfPrizesPending": 20930,
           "totalNumberOfPrizes": 66210,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 302.0,
-          "numberOfPrizesPending": 24899,
+          "numberOfPrizesPending": 24840,
           "totalNumberOfPrizes": 79439,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 166.0,
-          "numberOfPrizesPending": 47046,
+          "numberOfPrizesPending": 46957,
           "totalNumberOfPrizes": 144799,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 125.0,
-          "numberOfPrizesPending": 61352,
+          "numberOfPrizesPending": 61220,
           "totalNumberOfPrizes": 191260,
           "type": "Cash Prize"
         },
         {
           "value": 12.0,
           "odds": 101.0,
-          "numberOfPrizesPending": 77667,
+          "numberOfPrizesPending": 77504,
           "totalNumberOfPrizes": 238434,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 62.0,
-          "numberOfPrizesPending": 125149,
+          "numberOfPrizesPending": 124854,
           "totalNumberOfPrizes": 386290,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 12.0,
-          "numberOfPrizesPending": 651428,
+          "numberOfPrizesPending": 650051,
           "totalNumberOfPrizes": 1968740,
           "type": "Cash Prize"
         },
         {
           "value": 4.0,
           "odds": 9.0,
-          "numberOfPrizesPending": 886505,
+          "numberOfPrizesPending": 884643,
           "totalNumberOfPrizes": 2636828,
           "type": "Cash Prize"
         },
         {
           "value": 3.0,
           "odds": 17.0,
-          "numberOfPrizesPending": 530902,
+          "numberOfPrizesPending": 529890,
           "totalNumberOfPrizes": 1440000,
           "type": "Free Ticket"
         }
@@ -4184,7 +3517,7 @@
         {
           "value": 500.0,
           "odds": 3518.0,
-          "numberOfPrizesPending": 768,
+          "numberOfPrizesPending": 767,
           "totalNumberOfPrizes": 4040,
           "type": "Cash Prize"
         },
@@ -4198,42 +3531,42 @@
         {
           "value": 100.0,
           "odds": 70.0,
-          "numberOfPrizesPending": 36605,
+          "numberOfPrizesPending": 36566,
           "totalNumberOfPrizes": 202168,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 44.0,
-          "numberOfPrizesPending": 61370,
+          "numberOfPrizesPending": 61313,
           "totalNumberOfPrizes": 320073,
           "type": "Cash Prize"
         },
         {
           "value": 25.0,
           "odds": 36.0,
-          "numberOfPrizesPending": 72794,
+          "numberOfPrizesPending": 72736,
           "totalNumberOfPrizes": 391106,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 17.0,
-          "numberOfPrizesPending": 159278,
+          "numberOfPrizesPending": 159127,
           "totalNumberOfPrizes": 852723,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 265039,
+          "numberOfPrizesPending": 264833,
           "totalNumberOfPrizes": 1421205,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 17.0,
-          "numberOfPrizesPending": 165093,
+          "numberOfPrizesPending": 164965,
           "totalNumberOfPrizes": 852723,
           "type": "Free Ticket"
         }
@@ -4263,56 +3596,56 @@
         {
           "value": 500.0,
           "odds": 246.0,
-          "numberOfPrizesPending": 23947,
+          "numberOfPrizesPending": 23898,
           "totalNumberOfPrizes": 73184,
           "type": "Cash Prize"
         },
         {
           "value": 250.0,
           "odds": 367.0,
-          "numberOfPrizesPending": 15064,
+          "numberOfPrizesPending": 15027,
           "totalNumberOfPrizes": 49002,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 91.0,
-          "numberOfPrizesPending": 62388,
+          "numberOfPrizesPending": 62250,
           "totalNumberOfPrizes": 198838,
           "type": "Cash Prize"
         },
         {
           "value": 75.0,
           "odds": 59.0,
-          "numberOfPrizesPending": 98623,
+          "numberOfPrizesPending": 98378,
           "totalNumberOfPrizes": 303575,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 193684,
+          "numberOfPrizesPending": 193268,
           "totalNumberOfPrizes": 600000,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 15.0,
-          "numberOfPrizesPending": 386616,
+          "numberOfPrizesPending": 385681,
           "totalNumberOfPrizes": 1200000,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 15.0,
-          "numberOfPrizesPending": 387351,
+          "numberOfPrizesPending": 386406,
           "totalNumberOfPrizes": 1200000,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 594504,
+          "numberOfPrizesPending": 593056,
           "totalNumberOfPrizes": 1800000,
           "type": "Free Ticket"
         }
@@ -4356,56 +3689,56 @@
         {
           "value": 50.0,
           "odds": 2547.0,
-          "numberOfPrizesPending": 2450,
+          "numberOfPrizesPending": 2448,
           "totalNumberOfPrizes": 5025,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 200.0,
-          "numberOfPrizesPending": 31237,
+          "numberOfPrizesPending": 31225,
           "totalNumberOfPrizes": 63928,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 249.0,
-          "numberOfPrizesPending": 25140,
+          "numberOfPrizesPending": 25122,
           "totalNumberOfPrizes": 51343,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 167.0,
-          "numberOfPrizesPending": 37719,
+          "numberOfPrizesPending": 37701,
           "totalNumberOfPrizes": 76542,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 45.0,
-          "numberOfPrizesPending": 140186,
+          "numberOfPrizesPending": 140110,
           "totalNumberOfPrizes": 281670,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 28.0,
-          "numberOfPrizesPending": 233514,
+          "numberOfPrizesPending": 233387,
           "totalNumberOfPrizes": 461714,
           "type": "Cash Prize"
         },
         {
           "value": 4.0,
           "odds": 14.0,
-          "numberOfPrizesPending": 456813,
+          "numberOfPrizesPending": 456584,
           "totalNumberOfPrizes": 894935,
           "type": "Cash Prize"
         },
         {
           "value": 2.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 660767,
+          "numberOfPrizesPending": 660435,
           "totalNumberOfPrizes": 1280000,
           "type": "Free Ticket"
         }
@@ -4442,63 +3775,63 @@
         {
           "value": 500.0,
           "odds": 3980.0,
-          "numberOfPrizesPending": 2234,
+          "numberOfPrizesPending": 2229,
           "totalNumberOfPrizes": 6030,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 398.0,
-          "numberOfPrizesPending": 21943,
+          "numberOfPrizesPending": 21915,
           "totalNumberOfPrizes": 60256,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 249.0,
-          "numberOfPrizesPending": 35666,
+          "numberOfPrizesPending": 35619,
           "totalNumberOfPrizes": 96213,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 123.0,
-          "numberOfPrizesPending": 73542,
+          "numberOfPrizesPending": 73439,
           "totalNumberOfPrizes": 195339,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 40.0,
-          "numberOfPrizesPending": 228494,
+          "numberOfPrizesPending": 228154,
           "totalNumberOfPrizes": 600000,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 33.0,
-          "numberOfPrizesPending": 272630,
+          "numberOfPrizesPending": 272230,
           "totalNumberOfPrizes": 719518,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 18.0,
-          "numberOfPrizesPending": 508805,
+          "numberOfPrizesPending": 508040,
           "totalNumberOfPrizes": 1320723,
           "type": "Cash Prize"
         },
         {
           "value": 6.0,
           "odds": 16.0,
-          "numberOfPrizesPending": 605864,
+          "numberOfPrizesPending": 605061,
           "totalNumberOfPrizes": 1500000,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 13.0,
-          "numberOfPrizesPending": 723354,
+          "numberOfPrizesPending": 722319,
           "totalNumberOfPrizes": 1800000,
           "type": "Free Ticket"
         }
@@ -4549,56 +3882,56 @@
         {
           "value": 500.0,
           "odds": 2972.0,
-          "numberOfPrizesPending": 3357,
+          "numberOfPrizesPending": 3342,
           "totalNumberOfPrizes": 7269,
           "type": "Cash Prize"
         },
         {
           "value": 200.0,
           "odds": 652.0,
-          "numberOfPrizesPending": 15313,
+          "numberOfPrizesPending": 15266,
           "totalNumberOfPrizes": 33123,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 93.0,
-          "numberOfPrizesPending": 106293,
+          "numberOfPrizesPending": 105981,
           "totalNumberOfPrizes": 232023,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 62.0,
-          "numberOfPrizesPending": 160972,
+          "numberOfPrizesPending": 160499,
           "totalNumberOfPrizes": 350660,
           "type": "Cash Prize"
         },
         {
           "value": 25.0,
           "odds": 38.0,
-          "numberOfPrizesPending": 265451,
+          "numberOfPrizesPending": 264635,
           "totalNumberOfPrizes": 575497,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 14.0,
-          "numberOfPrizesPending": 701085,
+          "numberOfPrizesPending": 699066,
           "totalNumberOfPrizes": 1514820,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 1000665,
+          "numberOfPrizesPending": 997542,
           "totalNumberOfPrizes": 2156240,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 17.0,
-          "numberOfPrizesPending": 609678,
+          "numberOfPrizesPending": 607889,
           "totalNumberOfPrizes": 1296000,
           "type": "Free Ticket"
         }
@@ -4656,63 +3989,63 @@
         {
           "value": 500.0,
           "odds": 300.0,
-          "numberOfPrizesPending": 40593,
+          "numberOfPrizesPending": 40462,
           "totalNumberOfPrizes": 80016,
           "type": "Cash Prize"
         },
         {
           "value": 250.0,
           "odds": 240.0,
-          "numberOfPrizesPending": 50686,
+          "numberOfPrizesPending": 50499,
           "totalNumberOfPrizes": 100192,
           "type": "Cash Prize"
         },
         {
           "value": 150.0,
           "odds": 107.0,
-          "numberOfPrizesPending": 113593,
+          "numberOfPrizesPending": 113213,
           "totalNumberOfPrizes": 224924,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 60.0,
-          "numberOfPrizesPending": 202324,
+          "numberOfPrizesPending": 201614,
           "totalNumberOfPrizes": 400178,
           "type": "Cash Prize"
         },
         {
           "value": 75.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 404796,
+          "numberOfPrizesPending": 403366,
           "totalNumberOfPrizes": 799801,
           "type": "Cash Prize"
         },
         {
           "value": 60.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 404903,
+          "numberOfPrizesPending": 403504,
           "totalNumberOfPrizes": 799869,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 15.0,
-          "numberOfPrizesPending": 810307,
+          "numberOfPrizesPending": 807495,
           "totalNumberOfPrizes": 1600000,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 1216792,
+          "numberOfPrizesPending": 1212500,
           "totalNumberOfPrizes": 2400000,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 1225545,
+          "numberOfPrizesPending": 1221322,
           "totalNumberOfPrizes": 2400000,
           "type": "Free Ticket"
         }
@@ -4735,56 +4068,56 @@
         {
           "value": 100.0,
           "odds": 8116.0,
-          "numberOfPrizesPending": 449,
+          "numberOfPrizesPending": 447,
           "totalNumberOfPrizes": 3105,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 2017.0,
-          "numberOfPrizesPending": 2039,
+          "numberOfPrizesPending": 2035,
           "totalNumberOfPrizes": 12492,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 299.0,
-          "numberOfPrizesPending": 14327,
+          "numberOfPrizesPending": 14295,
           "totalNumberOfPrizes": 84396,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 92.0,
-          "numberOfPrizesPending": 50496,
+          "numberOfPrizesPending": 50388,
           "totalNumberOfPrizes": 272874,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 50.0,
-          "numberOfPrizesPending": 93513,
+          "numberOfPrizesPending": 93263,
           "totalNumberOfPrizes": 503334,
           "type": "Cash Prize"
         },
         {
           "value": 4.0,
           "odds": 48.0,
-          "numberOfPrizesPending": 110361,
+          "numberOfPrizesPending": 110114,
           "totalNumberOfPrizes": 523938,
           "type": "Cash Prize"
         },
         {
           "value": 2.0,
           "odds": 15.0,
-          "numberOfPrizesPending": 395212,
+          "numberOfPrizesPending": 394427,
           "totalNumberOfPrizes": 1680459,
           "type": "Cash Prize"
         },
         {
           "value": 1.0,
           "odds": 9.0,
-          "numberOfPrizesPending": 637071,
+          "numberOfPrizesPending": 635750,
           "totalNumberOfPrizes": 2730000,
           "type": "Free Ticket"
         }
@@ -4814,56 +4147,56 @@
         {
           "value": 500.0,
           "odds": 14797.0,
-          "numberOfPrizesPending": 365,
+          "numberOfPrizesPending": 364,
           "totalNumberOfPrizes": 811,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 3595.0,
-          "numberOfPrizesPending": 1532,
+          "numberOfPrizesPending": 1530,
           "totalNumberOfPrizes": 3338,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 612.0,
-          "numberOfPrizesPending": 9324,
+          "numberOfPrizesPending": 9319,
           "totalNumberOfPrizes": 19600,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 80.0,
-          "numberOfPrizesPending": 70765,
+          "numberOfPrizesPending": 70721,
           "totalNumberOfPrizes": 150320,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 33.0,
-          "numberOfPrizesPending": 172923,
+          "numberOfPrizesPending": 172807,
           "totalNumberOfPrizes": 360055,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 25.0,
-          "numberOfPrizesPending": 234628,
+          "numberOfPrizesPending": 234461,
           "totalNumberOfPrizes": 478610,
           "type": "Cash Prize"
         },
         {
           "value": 3.0,
           "odds": 17.0,
-          "numberOfPrizesPending": 359731,
+          "numberOfPrizesPending": 359496,
           "totalNumberOfPrizes": 720000,
           "type": "Cash Prize"
         },
         {
           "value": 2.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 603133,
+          "numberOfPrizesPending": 602740,
           "totalNumberOfPrizes": 1200000,
           "type": "Free Ticket"
         }
@@ -4893,63 +4226,63 @@
         {
           "value": 300.0,
           "odds": 7998.0,
-          "numberOfPrizesPending": 2209,
+          "numberOfPrizesPending": 2196,
           "totalNumberOfPrizes": 4573,
           "type": "Cash Prize"
         },
         {
           "value": 75.0,
           "odds": 632.0,
-          "numberOfPrizesPending": 27409,
+          "numberOfPrizesPending": 27274,
           "totalNumberOfPrizes": 57873,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 413.0,
-          "numberOfPrizesPending": 42010,
+          "numberOfPrizesPending": 41777,
           "totalNumberOfPrizes": 88503,
           "type": "Cash Prize"
         },
         {
           "value": 25.0,
           "odds": 204.0,
-          "numberOfPrizesPending": 84423,
+          "numberOfPrizesPending": 83954,
           "totalNumberOfPrizes": 179708,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 175641,
+          "numberOfPrizesPending": 174741,
           "totalNumberOfPrizes": 365753,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 173482,
+          "numberOfPrizesPending": 172604,
           "totalNumberOfPrizes": 365705,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 31.0,
-          "numberOfPrizesPending": 569158,
+          "numberOfPrizesPending": 566402,
           "totalNumberOfPrizes": 1170397,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 9.0,
-          "numberOfPrizesPending": 1925526,
+          "numberOfPrizesPending": 1916679,
           "totalNumberOfPrizes": 3877151,
           "type": "Cash Prize"
         },
         {
           "value": 3.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 1851908,
+          "numberOfPrizesPending": 1843600,
           "totalNumberOfPrizes": 3657530,
           "type": "Free Ticket"
         }
@@ -4986,49 +4319,49 @@
         {
           "value": 500.0,
           "odds": 3412.0,
-          "numberOfPrizesPending": 851,
+          "numberOfPrizesPending": 848,
           "totalNumberOfPrizes": 6331,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 596.0,
-          "numberOfPrizesPending": 5368,
+          "numberOfPrizesPending": 5349,
           "totalNumberOfPrizes": 36223,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 238.0,
-          "numberOfPrizesPending": 13135,
+          "numberOfPrizesPending": 13109,
           "totalNumberOfPrizes": 90632,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 200.0,
-          "numberOfPrizesPending": 15961,
+          "numberOfPrizesPending": 15928,
           "totalNumberOfPrizes": 108024,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 40.0,
-          "numberOfPrizesPending": 83608,
+          "numberOfPrizesPending": 83427,
           "totalNumberOfPrizes": 540000,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 27.0,
-          "numberOfPrizesPending": 124791,
+          "numberOfPrizesPending": 124498,
           "totalNumberOfPrizes": 810000,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 7.0,
-          "numberOfPrizesPending": 481852,
+          "numberOfPrizesPending": 480817,
           "totalNumberOfPrizes": 2970000,
           "type": "Cash Prize"
         }
@@ -5044,14 +4377,14 @@
         {
           "value": 200.0,
           "odds": 38.0,
-          "numberOfPrizesPending": 175064,
+          "numberOfPrizesPending": 174153,
           "totalNumberOfPrizes": 467736,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 674037,
+          "numberOfPrizesPending": 670484,
           "totalNumberOfPrizes": 1800000,
           "type": "Cash Prize"
         }
@@ -5095,49 +4428,49 @@
         {
           "value": 50.0,
           "odds": 663.0,
-          "numberOfPrizesPending": 4973,
+          "numberOfPrizesPending": 4970,
           "totalNumberOfPrizes": 13570,
           "type": "Cash Prize"
         },
         {
           "value": 25.0,
           "odds": 133.0,
-          "numberOfPrizesPending": 24983,
+          "numberOfPrizesPending": 24964,
           "totalNumberOfPrizes": 67787,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 83.0,
-          "numberOfPrizesPending": 40341,
+          "numberOfPrizesPending": 40308,
           "totalNumberOfPrizes": 108042,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 42.0,
-          "numberOfPrizesPending": 81804,
+          "numberOfPrizesPending": 81738,
           "totalNumberOfPrizes": 215957,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 33.0,
-          "numberOfPrizesPending": 104343,
+          "numberOfPrizesPending": 104258,
           "totalNumberOfPrizes": 270044,
           "type": "Cash Prize"
         },
         {
           "value": 3.0,
           "odds": 17.0,
-          "numberOfPrizesPending": 214980,
+          "numberOfPrizesPending": 214828,
           "totalNumberOfPrizes": 539860,
           "type": "Cash Prize"
         },
         {
           "value": 2.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 369373,
+          "numberOfPrizesPending": 369082,
           "totalNumberOfPrizes": 900000,
           "type": "Free Ticket"
         }
@@ -5181,56 +4514,56 @@
         {
           "value": 100.0,
           "odds": 400.0,
-          "numberOfPrizesPending": 19343,
+          "numberOfPrizesPending": 19320,
           "totalNumberOfPrizes": 39451,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 250.0,
-          "numberOfPrizesPending": 31107,
+          "numberOfPrizesPending": 31060,
           "totalNumberOfPrizes": 63046,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 122.0,
-          "numberOfPrizesPending": 64136,
+          "numberOfPrizesPending": 64063,
           "totalNumberOfPrizes": 128868,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 40.0,
-          "numberOfPrizesPending": 197185,
+          "numberOfPrizesPending": 196917,
           "totalNumberOfPrizes": 394264,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 33.0,
-          "numberOfPrizesPending": 236322,
+          "numberOfPrizesPending": 236008,
           "totalNumberOfPrizes": 473086,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 18.0,
-          "numberOfPrizesPending": 436377,
+          "numberOfPrizesPending": 435810,
           "totalNumberOfPrizes": 867475,
           "type": "Cash Prize"
         },
         {
           "value": 6.0,
           "odds": 16.0,
-          "numberOfPrizesPending": 500058,
+          "numberOfPrizesPending": 499362,
           "totalNumberOfPrizes": 985680,
           "type": "Cash Prize"
         },
         {
           "value": 0.0,
           "odds": 13.0,
-          "numberOfPrizesPending": 599787,
+          "numberOfPrizesPending": 599034,
           "totalNumberOfPrizes": 1182816,
           "type": "Draw Game"
         }
@@ -5274,70 +4607,70 @@
         {
           "value": 500.0,
           "odds": 1361.0,
-          "numberOfPrizesPending": 4412,
+          "numberOfPrizesPending": 4394,
           "totalNumberOfPrizes": 11754,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 89.0,
-          "numberOfPrizesPending": 66970,
+          "numberOfPrizesPending": 66709,
           "totalNumberOfPrizes": 179164,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 59907,
+          "numberOfPrizesPending": 59683,
           "totalNumberOfPrizes": 159651,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 60150,
+          "numberOfPrizesPending": 59914,
           "totalNumberOfPrizes": 159742,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 60077,
+          "numberOfPrizesPending": 59833,
           "totalNumberOfPrizes": 159858,
           "type": "Cash Prize"
         },
         {
           "value": 25.0,
           "odds": 50.0,
-          "numberOfPrizesPending": 121088,
+          "numberOfPrizesPending": 120610,
           "totalNumberOfPrizes": 319754,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 20.0,
-          "numberOfPrizesPending": 304564,
+          "numberOfPrizesPending": 303378,
           "totalNumberOfPrizes": 800735,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 610335,
+          "numberOfPrizesPending": 607917,
           "totalNumberOfPrizes": 1600000,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 25.0,
-          "numberOfPrizesPending": 247504,
+          "numberOfPrizesPending": 246569,
           "totalNumberOfPrizes": 640000,
           "type": "Free Ticket"
         },
         {
           "value": 10.0,
           "odds": 25.0,
-          "numberOfPrizesPending": 244012,
+          "numberOfPrizesPending": 243012,
           "totalNumberOfPrizes": 638530,
           "type": "Cash Prize"
         }
@@ -5388,42 +4721,42 @@
         {
           "value": 500.0,
           "odds": 419.0,
-          "numberOfPrizesPending": 30626,
+          "numberOfPrizesPending": 30608,
           "totalNumberOfPrizes": 40103,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 33.0,
-          "numberOfPrizesPending": 384309,
+          "numberOfPrizesPending": 384079,
           "totalNumberOfPrizes": 504112,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 22.0,
-          "numberOfPrizesPending": 595228,
+          "numberOfPrizesPending": 594830,
           "totalNumberOfPrizes": 781304,
           "type": "Cash Prize"
         },
         {
           "value": 25.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 428218,
+          "numberOfPrizesPending": 427962,
           "totalNumberOfPrizes": 560000,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 1287323,
+          "numberOfPrizesPending": 1286496,
           "totalNumberOfPrizes": 1680000,
           "type": "Free Ticket"
         },
         {
           "value": 20.0,
           "odds": 7.0,
-          "numberOfPrizesPending": 1722015,
+          "numberOfPrizesPending": 1720895,
           "totalNumberOfPrizes": 2246740,
           "type": "Cash Prize"
         }
@@ -5460,70 +4793,70 @@
         {
           "value": 200.0,
           "odds": 21390.0,
-          "numberOfPrizesPending": 144,
+          "numberOfPrizesPending": 143,
           "totalNumberOfPrizes": 561,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 7937.0,
-          "numberOfPrizesPending": 362,
+          "numberOfPrizesPending": 360,
           "totalNumberOfPrizes": 1512,
           "type": "Cash Prize"
         },
         {
           "value": 75.0,
           "odds": 5911.0,
-          "numberOfPrizesPending": 451,
+          "numberOfPrizesPending": 450,
           "totalNumberOfPrizes": 2030,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 750.0,
-          "numberOfPrizesPending": 3648,
+          "numberOfPrizesPending": 3633,
           "totalNumberOfPrizes": 15996,
           "type": "Cash Prize"
         },
         {
           "value": 25.0,
           "odds": 274.0,
-          "numberOfPrizesPending": 10525,
+          "numberOfPrizesPending": 10484,
           "totalNumberOfPrizes": 43831,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 28567,
+          "numberOfPrizesPending": 28478,
           "totalNumberOfPrizes": 120000,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 50.0,
-          "numberOfPrizesPending": 59471,
+          "numberOfPrizesPending": 59285,
           "totalNumberOfPrizes": 240000,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 25.0,
-          "numberOfPrizesPending": 125254,
+          "numberOfPrizesPending": 124903,
           "totalNumberOfPrizes": 480000,
           "type": "Cash Prize"
         },
         {
           "value": 3.0,
           "odds": 20.0,
-          "numberOfPrizesPending": 163554,
+          "numberOfPrizesPending": 163108,
           "totalNumberOfPrizes": 600000,
           "type": "Cash Prize"
         },
         {
           "value": 2.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 336786,
+          "numberOfPrizesPending": 335814,
           "totalNumberOfPrizes": 1200000,
           "type": "Free Ticket"
         }
@@ -5560,98 +4893,98 @@
         {
           "value": 500.0,
           "odds": 8058.0,
-          "numberOfPrizesPending": 1494,
+          "numberOfPrizesPending": 1478,
           "totalNumberOfPrizes": 3062,
           "type": "Cash Prize"
         },
         {
           "value": 400.0,
           "odds": 3749.0,
-          "numberOfPrizesPending": 3174,
+          "numberOfPrizesPending": 3144,
           "totalNumberOfPrizes": 6582,
           "type": "Cash Prize"
         },
         {
           "value": 200.0,
           "odds": 1596.0,
-          "numberOfPrizesPending": 7326,
+          "numberOfPrizesPending": 7255,
           "totalNumberOfPrizes": 15457,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 599.0,
-          "numberOfPrizesPending": 20036,
+          "numberOfPrizesPending": 19869,
           "totalNumberOfPrizes": 41194,
           "type": "Cash Prize"
         },
         {
           "value": 75.0,
           "odds": 595.0,
-          "numberOfPrizesPending": 19981,
+          "numberOfPrizesPending": 19812,
           "totalNumberOfPrizes": 41452,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 437.0,
-          "numberOfPrizesPending": 27446,
+          "numberOfPrizesPending": 27235,
           "totalNumberOfPrizes": 56477,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 367.0,
-          "numberOfPrizesPending": 32544,
+          "numberOfPrizesPending": 32291,
           "totalNumberOfPrizes": 67243,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 198.0,
-          "numberOfPrizesPending": 60705,
+          "numberOfPrizesPending": 60204,
           "totalNumberOfPrizes": 124636,
           "type": "Cash Prize"
         },
         {
           "value": 25.0,
           "odds": 198.0,
-          "numberOfPrizesPending": 61235,
+          "numberOfPrizesPending": 60781,
           "totalNumberOfPrizes": 124576,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 40.0,
-          "numberOfPrizesPending": 305782,
+          "numberOfPrizesPending": 303499,
           "totalNumberOfPrizes": 616858,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 32.0,
-          "numberOfPrizesPending": 381438,
+          "numberOfPrizesPending": 378541,
           "totalNumberOfPrizes": 771117,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 21.0,
-          "numberOfPrizesPending": 586101,
+          "numberOfPrizesPending": 581905,
           "totalNumberOfPrizes": 1156542,
           "type": "Cash Prize"
         },
         {
           "value": 6.0,
           "odds": 16.0,
-          "numberOfPrizesPending": 801531,
+          "numberOfPrizesPending": 796162,
           "totalNumberOfPrizes": 1542145,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 1283258,
+          "numberOfPrizesPending": 1274695,
           "totalNumberOfPrizes": 2467432,
           "type": "Free Ticket"
         }
@@ -5667,14 +5000,14 @@
         {
           "value": 100.0,
           "odds": 43.0,
-          "numberOfPrizesPending": 74833,
+          "numberOfPrizesPending": 73972,
           "totalNumberOfPrizes": 276255,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 325754,
+          "numberOfPrizesPending": 322111,
           "totalNumberOfPrizes": 1200000,
           "type": "Cash Prize"
         }
@@ -5732,49 +5065,49 @@
         {
           "value": 500.0,
           "odds": 573.0,
-          "numberOfPrizesPending": 17104,
+          "numberOfPrizesPending": 16990,
           "totalNumberOfPrizes": 31374,
           "type": "Cash Prize"
         },
         {
           "value": 250.0,
           "odds": 401.0,
-          "numberOfPrizesPending": 24630,
+          "numberOfPrizesPending": 24471,
           "totalNumberOfPrizes": 44845,
           "type": "Cash Prize"
         },
         {
           "value": 200.0,
           "odds": 184.0,
-          "numberOfPrizesPending": 53274,
+          "numberOfPrizesPending": 52962,
           "totalNumberOfPrizes": 97426,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 40.0,
-          "numberOfPrizesPending": 245050,
+          "numberOfPrizesPending": 243699,
           "totalNumberOfPrizes": 448992,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 21.0,
-          "numberOfPrizesPending": 458908,
+          "numberOfPrizesPending": 456243,
           "totalNumberOfPrizes": 838194,
           "type": "Cash Prize"
         },
         {
           "value": 25.0,
           "odds": 9.0,
-          "numberOfPrizesPending": 1050178,
+          "numberOfPrizesPending": 1044247,
           "totalNumberOfPrizes": 1916238,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 8.0,
-          "numberOfPrizesPending": 1321209,
+          "numberOfPrizesPending": 1313890,
           "totalNumberOfPrizes": 2395084,
           "type": "Free Ticket"
         }
@@ -5832,49 +5165,49 @@
         {
           "value": 500.0,
           "odds": 597.0,
-          "numberOfPrizesPending": 15545,
+          "numberOfPrizesPending": 15502,
           "totalNumberOfPrizes": 25115,
           "type": "Cash Prize"
         },
         {
           "value": 400.0,
           "odds": 603.0,
-          "numberOfPrizesPending": 15354,
+          "numberOfPrizesPending": 15303,
           "totalNumberOfPrizes": 24862,
           "type": "Cash Prize"
         },
         {
           "value": 200.0,
           "odds": 149.0,
-          "numberOfPrizesPending": 62129,
+          "numberOfPrizesPending": 61949,
           "totalNumberOfPrizes": 100536,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 23.0,
-          "numberOfPrizesPending": 408846,
+          "numberOfPrizesPending": 407654,
           "totalNumberOfPrizes": 661697,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 21.0,
-          "numberOfPrizesPending": 432384,
+          "numberOfPrizesPending": 431118,
           "totalNumberOfPrizes": 699212,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 926792,
+          "numberOfPrizesPending": 924182,
           "totalNumberOfPrizes": 1498258,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 6.0,
-          "numberOfPrizesPending": 1553172,
+          "numberOfPrizesPending": 1548645,
           "totalNumberOfPrizes": 2503636,
           "type": "Cash Prize"
         }
@@ -5911,49 +5244,49 @@
         {
           "value": 100.0,
           "odds": 3636.0,
-          "numberOfPrizesPending": 1976,
+          "numberOfPrizesPending": 1965,
           "totalNumberOfPrizes": 3300,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 600.0,
-          "numberOfPrizesPending": 11784,
+          "numberOfPrizesPending": 11744,
           "totalNumberOfPrizes": 20000,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 80.0,
-          "numberOfPrizesPending": 91682,
+          "numberOfPrizesPending": 91442,
           "totalNumberOfPrizes": 150000,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 33.0,
-          "numberOfPrizesPending": 219853,
+          "numberOfPrizesPending": 219270,
           "totalNumberOfPrizes": 360000,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 25.0,
-          "numberOfPrizesPending": 294616,
+          "numberOfPrizesPending": 293776,
           "totalNumberOfPrizes": 480000,
           "type": "Cash Prize"
         },
         {
           "value": 3.0,
           "odds": 17.0,
-          "numberOfPrizesPending": 449762,
+          "numberOfPrizesPending": 448548,
           "totalNumberOfPrizes": 720000,
           "type": "Cash Prize"
         },
         {
           "value": 2.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 752465,
+          "numberOfPrizesPending": 750520,
           "totalNumberOfPrizes": 1200000,
           "type": "Free Ticket"
         }
@@ -5969,56 +5302,56 @@
         {
           "value": 500.0,
           "odds": 686.0,
-          "numberOfPrizesPending": 12154,
+          "numberOfPrizesPending": 12035,
           "totalNumberOfPrizes": 29750,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 399.0,
-          "numberOfPrizesPending": 20708,
+          "numberOfPrizesPending": 20506,
           "totalNumberOfPrizes": 51110,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 214.0,
-          "numberOfPrizesPending": 38695,
+          "numberOfPrizesPending": 38314,
           "totalNumberOfPrizes": 95265,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 133.0,
-          "numberOfPrizesPending": 62591,
+          "numberOfPrizesPending": 61997,
           "totalNumberOfPrizes": 152856,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 64.0,
-          "numberOfPrizesPending": 131026,
+          "numberOfPrizesPending": 129820,
           "totalNumberOfPrizes": 318457,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 40.0,
-          "numberOfPrizesPending": 211471,
+          "numberOfPrizesPending": 209466,
           "totalNumberOfPrizes": 510000,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 9.0,
-          "numberOfPrizesPending": 910516,
+          "numberOfPrizesPending": 902224,
           "totalNumberOfPrizes": 2168086,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 16.0,
-          "numberOfPrizesPending": 548826,
+          "numberOfPrizesPending": 544099,
           "totalNumberOfPrizes": 1275000,
           "type": "Free Ticket"
         }
@@ -6069,49 +5402,49 @@
         {
           "value": 400.0,
           "odds": 4782.0,
-          "numberOfPrizesPending": 8482,
+          "numberOfPrizesPending": 8444,
           "totalNumberOfPrizes": 12547,
           "type": "Cash Prize"
         },
         {
           "value": 200.0,
           "odds": 534.0,
-          "numberOfPrizesPending": 75849,
+          "numberOfPrizesPending": 75487,
           "totalNumberOfPrizes": 112369,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 49.0,
-          "numberOfPrizesPending": 818017,
+          "numberOfPrizesPending": 814242,
           "totalNumberOfPrizes": 1212298,
           "type": "Cash Prize"
         },
         {
           "value": 60.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 406227,
+          "numberOfPrizesPending": 404430,
           "totalNumberOfPrizes": 601479,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 62.0,
-          "numberOfPrizesPending": 647805,
+          "numberOfPrizesPending": 644827,
           "totalNumberOfPrizes": 960217,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 12.0,
-          "numberOfPrizesPending": 3245556,
+          "numberOfPrizesPending": 3230465,
           "totalNumberOfPrizes": 4800000,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 6.0,
-          "numberOfPrizesPending": 6544367,
+          "numberOfPrizesPending": 6514924,
           "totalNumberOfPrizes": 9600000,
           "type": "Free Ticket"
         }
@@ -6155,56 +5488,56 @@
         {
           "value": 500.0,
           "odds": 459.0,
-          "numberOfPrizesPending": 15409,
+          "numberOfPrizesPending": 15337,
           "totalNumberOfPrizes": 26163,
           "type": "Cash Prize"
         },
         {
           "value": 250.0,
           "odds": 158.0,
-          "numberOfPrizesPending": 44480,
+          "numberOfPrizesPending": 44289,
           "totalNumberOfPrizes": 76023,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 40.0,
-          "numberOfPrizesPending": 175709,
+          "numberOfPrizesPending": 174985,
           "totalNumberOfPrizes": 299826,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 235195,
+          "numberOfPrizesPending": 234251,
           "totalNumberOfPrizes": 400000,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 235443,
+          "numberOfPrizesPending": 234509,
           "totalNumberOfPrizes": 400000,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 235752,
+          "numberOfPrizesPending": 234782,
           "totalNumberOfPrizes": 400000,
           "type": "Cash Prize"
         },
         {
           "value": 25.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 235984,
+          "numberOfPrizesPending": 235006,
           "totalNumberOfPrizes": 400000,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 6.0,
-          "numberOfPrizesPending": 1182032,
+          "numberOfPrizesPending": 1177209,
           "totalNumberOfPrizes": 2000000,
           "type": "Cash Prize"
         }
@@ -6234,70 +5567,70 @@
         {
           "value": 200.0,
           "odds": 5583.0,
-          "numberOfPrizesPending": 528,
+          "numberOfPrizesPending": 524,
           "totalNumberOfPrizes": 1433,
           "type": "Cash Prize"
         },
         {
           "value": 75.0,
           "odds": 4444.0,
-          "numberOfPrizesPending": 638,
+          "numberOfPrizesPending": 637,
           "totalNumberOfPrizes": 1800,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 2609.0,
-          "numberOfPrizesPending": 1128,
+          "numberOfPrizesPending": 1122,
           "totalNumberOfPrizes": 3066,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 200.0,
-          "numberOfPrizesPending": 15327,
+          "numberOfPrizesPending": 15246,
           "totalNumberOfPrizes": 39994,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 250.0,
-          "numberOfPrizesPending": 12089,
+          "numberOfPrizesPending": 12034,
           "totalNumberOfPrizes": 32013,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 167.0,
-          "numberOfPrizesPending": 18255,
+          "numberOfPrizesPending": 18179,
           "totalNumberOfPrizes": 47987,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 45.0,
-          "numberOfPrizesPending": 69809,
+          "numberOfPrizesPending": 69492,
           "totalNumberOfPrizes": 176031,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 28.0,
-          "numberOfPrizesPending": 115415,
+          "numberOfPrizesPending": 114867,
           "totalNumberOfPrizes": 288157,
           "type": "Cash Prize"
         },
         {
           "value": 4.0,
           "odds": 14.0,
-          "numberOfPrizesPending": 230070,
+          "numberOfPrizesPending": 229032,
           "totalNumberOfPrizes": 559710,
           "type": "Cash Prize"
         },
         {
           "value": 2.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 338537,
+          "numberOfPrizesPending": 337134,
           "totalNumberOfPrizes": 800000,
           "type": "Free Ticket"
         }
@@ -6327,63 +5660,63 @@
         {
           "value": 500.0,
           "odds": 11966.0,
-          "numberOfPrizesPending": 1047,
+          "numberOfPrizesPending": 1043,
           "totalNumberOfPrizes": 1442,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 800.0,
-          "numberOfPrizesPending": 15346,
+          "numberOfPrizesPending": 15291,
           "totalNumberOfPrizes": 21573,
           "type": "Cash Prize"
         },
         {
           "value": 75.0,
           "odds": 601.0,
-          "numberOfPrizesPending": 20432,
+          "numberOfPrizesPending": 20330,
           "totalNumberOfPrizes": 28703,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 286.0,
-          "numberOfPrizesPending": 43015,
+          "numberOfPrizesPending": 42846,
           "totalNumberOfPrizes": 60254,
           "type": "Cash Prize"
         },
         {
           "value": 25.0,
           "odds": 125.0,
-          "numberOfPrizesPending": 98563,
+          "numberOfPrizesPending": 98196,
           "totalNumberOfPrizes": 138046,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 124686,
+          "numberOfPrizesPending": 124242,
           "totalNumberOfPrizes": 172550,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 50.0,
-          "numberOfPrizesPending": 247827,
+          "numberOfPrizesPending": 246900,
           "totalNumberOfPrizes": 345100,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 8.0,
-          "numberOfPrizesPending": 1501107,
+          "numberOfPrizesPending": 1495714,
           "totalNumberOfPrizes": 2070600,
           "type": "Cash Prize"
         },
         {
           "value": 3.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 1262092,
+          "numberOfPrizesPending": 1257664,
           "totalNumberOfPrizes": 1725500,
           "type": "Free Ticket"
         }
@@ -6420,56 +5753,56 @@
         {
           "value": 500.0,
           "odds": 3005.0,
-          "numberOfPrizesPending": 7085,
+          "numberOfPrizesPending": 7052,
           "totalNumberOfPrizes": 9984,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 334.0,
-          "numberOfPrizesPending": 64292,
+          "numberOfPrizesPending": 64009,
           "totalNumberOfPrizes": 89922,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 215275,
+          "numberOfPrizesPending": 214355,
           "totalNumberOfPrizes": 300077,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 40.0,
-          "numberOfPrizesPending": 538623,
+          "numberOfPrizesPending": 536331,
           "totalNumberOfPrizes": 750000,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 27.0,
-          "numberOfPrizesPending": 811047,
+          "numberOfPrizesPending": 807688,
           "totalNumberOfPrizes": 1125000,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 20.0,
-          "numberOfPrizesPending": 1083315,
+          "numberOfPrizesPending": 1078590,
           "totalNumberOfPrizes": 1500000,
           "type": "Cash Prize"
         },
         {
           "value": 6.0,
           "odds": 16.0,
-          "numberOfPrizesPending": 1365368,
+          "numberOfPrizesPending": 1359688,
           "totalNumberOfPrizes": 1875000,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 11.0,
-          "numberOfPrizesPending": 1910606,
+          "numberOfPrizesPending": 1902750,
           "totalNumberOfPrizes": 2625000,
           "type": "Free Ticket"
         }
@@ -6506,63 +5839,63 @@
         {
           "value": 500.0,
           "odds": 7469.0,
-          "numberOfPrizesPending": 1518,
+          "numberOfPrizesPending": 1511,
           "totalNumberOfPrizes": 2410,
           "type": "Cash Prize"
         },
         {
           "value": 400.0,
           "odds": 4022.0,
-          "numberOfPrizesPending": 2791,
+          "numberOfPrizesPending": 2783,
           "totalNumberOfPrizes": 4475,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 113351,
+          "numberOfPrizesPending": 112754,
           "totalNumberOfPrizes": 180048,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 133.0,
-          "numberOfPrizesPending": 85100,
+          "numberOfPrizesPending": 84614,
           "totalNumberOfPrizes": 134946,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 120.0,
-          "numberOfPrizesPending": 94677,
+          "numberOfPrizesPending": 94138,
           "totalNumberOfPrizes": 150007,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 50.0,
-          "numberOfPrizesPending": 227799,
+          "numberOfPrizesPending": 226590,
           "totalNumberOfPrizes": 359987,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 17.0,
-          "numberOfPrizesPending": 685713,
+          "numberOfPrizesPending": 682107,
           "totalNumberOfPrizes": 1080000,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 1146705,
+          "numberOfPrizesPending": 1140733,
           "totalNumberOfPrizes": 1800000,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 17.0,
-          "numberOfPrizesPending": 692388,
+          "numberOfPrizesPending": 688809,
           "totalNumberOfPrizes": 1080000,
           "type": "Free Ticket"
         }
@@ -6613,49 +5946,49 @@
         {
           "value": 500.0,
           "odds": 480.0,
-          "numberOfPrizesPending": 24625,
+          "numberOfPrizesPending": 24567,
           "totalNumberOfPrizes": 31218,
           "type": "Cash Prize"
         },
         {
           "value": 400.0,
           "odds": 60.0,
-          "numberOfPrizesPending": 196827,
+          "numberOfPrizesPending": 196324,
           "totalNumberOfPrizes": 249813,
           "type": "Cash Prize"
         },
         {
           "value": 200.0,
           "odds": 116.0,
-          "numberOfPrizesPending": 102087,
+          "numberOfPrizesPending": 101861,
           "totalNumberOfPrizes": 129438,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 29.0,
-          "numberOfPrizesPending": 413942,
+          "numberOfPrizesPending": 413008,
           "totalNumberOfPrizes": 525141,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 15.0,
-          "numberOfPrizesPending": 789447,
+          "numberOfPrizesPending": 787640,
           "totalNumberOfPrizes": 1000000,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 6.0,
-          "numberOfPrizesPending": 1975184,
+          "numberOfPrizesPending": 1970632,
           "totalNumberOfPrizes": 2500000,
           "type": "Free Ticket"
         },
         {
           "value": 40.0,
           "odds": 8.0,
-          "numberOfPrizesPending": 1579167,
+          "numberOfPrizesPending": 1575473,
           "totalNumberOfPrizes": 2000000,
           "type": "Cash Prize"
         }
@@ -6678,56 +6011,56 @@
         {
           "value": 100.0,
           "odds": 8060.0,
-          "numberOfPrizesPending": 1525,
+          "numberOfPrizesPending": 1495,
           "totalNumberOfPrizes": 2531,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 2010.0,
-          "numberOfPrizesPending": 6171,
+          "numberOfPrizesPending": 6101,
           "totalNumberOfPrizes": 10151,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 300.0,
-          "numberOfPrizesPending": 42449,
+          "numberOfPrizesPending": 41974,
           "totalNumberOfPrizes": 68027,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 92.0,
-          "numberOfPrizesPending": 139729,
+          "numberOfPrizesPending": 138149,
           "totalNumberOfPrizes": 220901,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 50.0,
-          "numberOfPrizesPending": 262152,
+          "numberOfPrizesPending": 259250,
           "totalNumberOfPrizes": 408072,
           "type": "Cash Prize"
         },
         {
           "value": 4.0,
           "odds": 48.0,
-          "numberOfPrizesPending": 276321,
+          "numberOfPrizesPending": 273362,
           "totalNumberOfPrizes": 425054,
           "type": "Cash Prize"
         },
         {
           "value": 2.0,
           "odds": 15.0,
-          "numberOfPrizesPending": 898100,
+          "numberOfPrizesPending": 889015,
           "totalNumberOfPrizes": 1359937,
           "type": "Cash Prize"
         },
         {
           "value": 1.0,
           "odds": 9.0,
-          "numberOfPrizesPending": 1479307,
+          "numberOfPrizesPending": 1465117,
           "totalNumberOfPrizes": 2210000,
           "type": "Free Ticket"
         }
@@ -6764,63 +6097,63 @@
         {
           "value": 500.0,
           "odds": 3008.0,
-          "numberOfPrizesPending": 2560,
+          "numberOfPrizesPending": 2539,
           "totalNumberOfPrizes": 4077,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 400.0,
-          "numberOfPrizesPending": 19551,
+          "numberOfPrizesPending": 19355,
           "totalNumberOfPrizes": 30667,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 219.0,
-          "numberOfPrizesPending": 35966,
+          "numberOfPrizesPending": 35613,
           "totalNumberOfPrizes": 56023,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 92.0,
-          "numberOfPrizesPending": 85318,
+          "numberOfPrizesPending": 84487,
           "totalNumberOfPrizes": 132837,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 40.0,
-          "numberOfPrizesPending": 198416,
+          "numberOfPrizesPending": 196482,
           "totalNumberOfPrizes": 306403,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 33.0,
-          "numberOfPrizesPending": 238648,
+          "numberOfPrizesPending": 236363,
           "totalNumberOfPrizes": 367662,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 18.0,
-          "numberOfPrizesPending": 441191,
+          "numberOfPrizesPending": 437185,
           "totalNumberOfPrizes": 674989,
           "type": "Cash Prize"
         },
         {
           "value": 6.0,
           "odds": 16.0,
-          "numberOfPrizesPending": 506754,
+          "numberOfPrizesPending": 502188,
           "totalNumberOfPrizes": 766370,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 13.0,
-          "numberOfPrizesPending": 612294,
+          "numberOfPrizesPending": 607021,
           "totalNumberOfPrizes": 919644,
           "type": "Free Ticket"
         }
@@ -6857,49 +6190,49 @@
         {
           "value": 500.0,
           "odds": 4009.0,
-          "numberOfPrizesPending": 1941,
+          "numberOfPrizesPending": 1922,
           "totalNumberOfPrizes": 2993,
           "type": "Cash Prize"
         },
         {
           "value": 200.0,
           "odds": 600.0,
-          "numberOfPrizesPending": 12920,
+          "numberOfPrizesPending": 12818,
           "totalNumberOfPrizes": 20007,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 75.0,
-          "numberOfPrizesPending": 103248,
+          "numberOfPrizesPending": 102390,
           "totalNumberOfPrizes": 160053,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 47.0,
-          "numberOfPrizesPending": 166042,
+          "numberOfPrizesPending": 164717,
           "totalNumberOfPrizes": 256967,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 25.0,
-          "numberOfPrizesPending": 310738,
+          "numberOfPrizesPending": 308274,
           "totalNumberOfPrizes": 480000,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 12.0,
-          "numberOfPrizesPending": 623098,
+          "numberOfPrizesPending": 618190,
           "totalNumberOfPrizes": 960000,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 8.0,
-          "numberOfPrizesPending": 940112,
+          "numberOfPrizesPending": 932830,
           "totalNumberOfPrizes": 1440000,
           "type": "Cash Prize"
         }
@@ -6936,63 +6269,63 @@
         {
           "value": 500.0,
           "odds": 463.0,
-          "numberOfPrizesPending": 17589,
+          "numberOfPrizesPending": 17481,
           "totalNumberOfPrizes": 25898,
           "type": "Cash Prize"
         },
         {
           "value": 250.0,
           "odds": 353.0,
-          "numberOfPrizesPending": 23048,
+          "numberOfPrizesPending": 22891,
           "totalNumberOfPrizes": 34011,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 88.0,
-          "numberOfPrizesPending": 92360,
+          "numberOfPrizesPending": 91805,
           "totalNumberOfPrizes": 135922,
           "type": "Cash Prize"
         },
         {
           "value": 75.0,
           "odds": 60.0,
-          "numberOfPrizesPending": 136773,
+          "numberOfPrizesPending": 135901,
           "totalNumberOfPrizes": 201341,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 271246,
+          "numberOfPrizesPending": 269540,
           "totalNumberOfPrizes": 400000,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 271628,
+          "numberOfPrizesPending": 269914,
           "totalNumberOfPrizes": 400000,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 15.0,
-          "numberOfPrizesPending": 544084,
+          "numberOfPrizesPending": 540625,
           "totalNumberOfPrizes": 800000,
           "type": "Cash Prize"
         },
         {
           "value": 25.0,
           "odds": 15.0,
-          "numberOfPrizesPending": 544988,
+          "numberOfPrizesPending": 541559,
           "totalNumberOfPrizes": 800000,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 818184,
+          "numberOfPrizesPending": 813011,
           "totalNumberOfPrizes": 1200000,
           "type": "Free Ticket"
         }
@@ -7022,56 +6355,56 @@
         {
           "value": 500.0,
           "odds": 39521.0,
-          "numberOfPrizesPending": 282,
+          "numberOfPrizesPending": 276,
           "totalNumberOfPrizes": 334,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 1197.0,
-          "numberOfPrizesPending": 9114,
+          "numberOfPrizesPending": 9054,
           "totalNumberOfPrizes": 11023,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 706.0,
-          "numberOfPrizesPending": 15504,
+          "numberOfPrizesPending": 15388,
           "totalNumberOfPrizes": 18698,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 83.0,
-          "numberOfPrizesPending": 133433,
+          "numberOfPrizesPending": 132489,
           "totalNumberOfPrizes": 158337,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 33.0,
-          "numberOfPrizesPending": 334398,
+          "numberOfPrizesPending": 331929,
           "totalNumberOfPrizes": 396237,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 25.0,
-          "numberOfPrizesPending": 447583,
+          "numberOfPrizesPending": 444320,
           "totalNumberOfPrizes": 527907,
           "type": "Cash Prize"
         },
         {
           "value": 3.0,
           "odds": 17.0,
-          "numberOfPrizesPending": 674694,
+          "numberOfPrizesPending": 670093,
           "totalNumberOfPrizes": 791785,
           "type": "Cash Prize"
         },
         {
           "value": 2.0,
           "odds": 11.0,
-          "numberOfPrizesPending": 1014538,
+          "numberOfPrizesPending": 1007614,
           "totalNumberOfPrizes": 1188000,
           "type": "Free Ticket"
         }
@@ -7101,49 +6434,49 @@
         {
           "value": 100.0,
           "odds": 1195.0,
-          "numberOfPrizesPending": 8540,
+          "numberOfPrizesPending": 8489,
           "totalNumberOfPrizes": 10046,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 402.0,
-          "numberOfPrizesPending": 25528,
+          "numberOfPrizesPending": 25361,
           "totalNumberOfPrizes": 29886,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 71.0,
-          "numberOfPrizesPending": 143761,
+          "numberOfPrizesPending": 142854,
           "totalNumberOfPrizes": 167973,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 38.0,
-          "numberOfPrizesPending": 268378,
+          "numberOfPrizesPending": 266703,
           "totalNumberOfPrizes": 312010,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 10.0,
-          "numberOfPrizesPending": 1031756,
+          "numberOfPrizesPending": 1025165,
           "totalNumberOfPrizes": 1199984,
           "type": "Cash Prize"
         },
         {
           "value": 4.0,
           "odds": 9.0,
-          "numberOfPrizesPending": 1138008,
+          "numberOfPrizesPending": 1130808,
           "totalNumberOfPrizes": 1320130,
           "type": "Cash Prize"
         },
         {
           "value": 3.0,
           "odds": 17.0,
-          "numberOfPrizesPending": 624806,
+          "numberOfPrizesPending": 620978,
           "totalNumberOfPrizes": 720000,
           "type": "Free Ticket"
         }
@@ -7180,56 +6513,56 @@
         {
           "value": 200.0,
           "odds": 2002.0,
-          "numberOfPrizesPending": 7386,
+          "numberOfPrizesPending": 7341,
           "totalNumberOfPrizes": 8991,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 300.0,
-          "numberOfPrizesPending": 49215,
+          "numberOfPrizesPending": 48828,
           "totalNumberOfPrizes": 59940,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 120.0,
-          "numberOfPrizesPending": 123207,
+          "numberOfPrizesPending": 122292,
           "totalNumberOfPrizes": 150045,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 40.0,
-          "numberOfPrizesPending": 371455,
+          "numberOfPrizesPending": 368686,
           "totalNumberOfPrizes": 450000,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 27.0,
-          "numberOfPrizesPending": 558206,
+          "numberOfPrizesPending": 554129,
           "totalNumberOfPrizes": 675000,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 16.0,
-          "numberOfPrizesPending": 933178,
+          "numberOfPrizesPending": 926614,
           "totalNumberOfPrizes": 1125000,
           "type": "Cash Prize"
         },
         {
           "value": 6.0,
           "odds": 16.0,
-          "numberOfPrizesPending": 939478,
+          "numberOfPrizesPending": 933022,
           "totalNumberOfPrizes": 1125000,
           "type": "Cash Prize"
         },
         {
           "value": 5.0,
           "odds": 11.0,
-          "numberOfPrizesPending": 1314713,
+          "numberOfPrizesPending": 1305748,
           "totalNumberOfPrizes": 1575000,
           "type": "Free Ticket"
         }
@@ -7252,56 +6585,56 @@
         {
           "value": 500.0,
           "odds": 944.0,
-          "numberOfPrizesPending": 12735,
+          "numberOfPrizesPending": 12668,
           "totalNumberOfPrizes": 15247,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 118.0,
-          "numberOfPrizesPending": 101816,
+          "numberOfPrizesPending": 101191,
           "totalNumberOfPrizes": 121873,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 100.0,
-          "numberOfPrizesPending": 120625,
+          "numberOfPrizesPending": 119967,
           "totalNumberOfPrizes": 143957,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 91.0,
-          "numberOfPrizesPending": 132150,
+          "numberOfPrizesPending": 131362,
           "totalNumberOfPrizes": 157703,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 11.0,
-          "numberOfPrizesPending": 1087639,
+          "numberOfPrizesPending": 1081497,
           "totalNumberOfPrizes": 1296070,
           "type": "Cash Prize"
         },
         {
           "value": 15.0,
           "odds": 25.0,
-          "numberOfPrizesPending": 484137,
+          "numberOfPrizesPending": 481380,
           "totalNumberOfPrizes": 576000,
           "type": "Cash Prize"
         },
         {
           "value": 10.0,
           "odds": 17.0,
-          "numberOfPrizesPending": 727809,
+          "numberOfPrizesPending": 723736,
           "totalNumberOfPrizes": 864000,
           "type": "Free Ticket"
         },
         {
           "value": 10.0,
           "odds": 13.0,
-          "numberOfPrizesPending": 969322,
+          "numberOfPrizesPending": 963782,
           "totalNumberOfPrizes": 1151860,
           "type": "Cash Prize"
         }
@@ -7345,43 +6678,415 @@
         {
           "value": 500.0,
           "odds": 150.0,
-          "numberOfPrizesPending": 89164,
+          "numberOfPrizesPending": 88808,
           "totalNumberOfPrizes": 101585,
           "type": "Cash Prize"
         },
         {
           "value": 100.0,
           "odds": 57.0,
-          "numberOfPrizesPending": 233700,
+          "numberOfPrizesPending": 232812,
           "totalNumberOfPrizes": 266540,
           "type": "Cash Prize"
         },
         {
           "value": 50.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 444603,
+          "numberOfPrizesPending": 442868,
           "totalNumberOfPrizes": 507449,
           "type": "Cash Prize"
         },
         {
           "value": 40.0,
           "odds": 30.0,
-          "numberOfPrizesPending": 444755,
+          "numberOfPrizesPending": 443024,
           "totalNumberOfPrizes": 507449,
           "type": "Cash Prize"
         },
         {
           "value": 30.0,
           "odds": 15.0,
-          "numberOfPrizesPending": 889683,
+          "numberOfPrizesPending": 886167,
           "totalNumberOfPrizes": 1014898,
           "type": "Cash Prize"
         },
         {
           "value": 20.0,
           "odds": 8.0,
-          "numberOfPrizesPending": 1781449,
+          "numberOfPrizesPending": 1774746,
           "totalNumberOfPrizes": 2029796,
+          "type": "Free Ticket"
+        }
+      ]
+    },
+    {
+      "name": "Year of the Goat",
+      "gameNumber": 1759,
+      "price": 1,
+      "productPage": "/scratchers/$1/year-of-the-goat-1759",
+      "winningOddsText": "4.59",
+      "prizeTiers": [
+        {
+          "value": 888.0,
+          "odds": 480000.0,
+          "numberOfPrizesPending": 40,
+          "totalNumberOfPrizes": 40,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 100.0,
+          "odds": 15907.0,
+          "numberOfPrizesPending": 1207,
+          "totalNumberOfPrizes": 1207,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 88.0,
+          "odds": 7512.0,
+          "numberOfPrizesPending": 2556,
+          "totalNumberOfPrizes": 2556,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 30.0,
+          "odds": 960.0,
+          "numberOfPrizesPending": 20005,
+          "totalNumberOfPrizes": 20005,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 18.0,
+          "odds": 240.0,
+          "numberOfPrizesPending": 80000,
+          "totalNumberOfPrizes": 80000,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 10.0,
+          "odds": 120.0,
+          "numberOfPrizesPending": 159888,
+          "totalNumberOfPrizes": 159889,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 8.0,
+          "odds": 60.0,
+          "numberOfPrizesPending": 320111,
+          "totalNumberOfPrizes": 320111,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 4.0,
+          "odds": 48.0,
+          "numberOfPrizesPending": 400111,
+          "totalNumberOfPrizes": 400111,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 2.0,
+          "odds": 16.0,
+          "numberOfPrizesPending": 1199889,
+          "totalNumberOfPrizes": 1199889,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 1.0,
+          "odds": 10.0,
+          "numberOfPrizesPending": 1999998,
+          "totalNumberOfPrizes": 2000000,
+          "type": "Free Ticket"
+        }
+      ]
+    },
+    {
+      "name": "Bingo Night Multiplier",
+      "gameNumber": 1760,
+      "price": 5,
+      "productPage": "/scratchers/$5/bingo-night-multiplier-1760",
+      "winningOddsText": "3.38",
+      "prizeTiers": [
+        {
+          "value": 75000.0,
+          "odds": 1270487.0,
+          "numberOfPrizesPending": 12,
+          "totalNumberOfPrizes": 12,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 5000.0,
+          "odds": 58638.0,
+          "numberOfPrizesPending": 260,
+          "totalNumberOfPrizes": 260,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 1000.0,
+          "odds": 25075.0,
+          "numberOfPrizesPending": 608,
+          "totalNumberOfPrizes": 608,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 500.0,
+          "odds": 2395.0,
+          "numberOfPrizesPending": 6367,
+          "totalNumberOfPrizes": 6367,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 150.0,
+          "odds": 1301.0,
+          "numberOfPrizesPending": 11719,
+          "totalNumberOfPrizes": 11719,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 100.0,
+          "odds": 747.0,
+          "numberOfPrizesPending": 20404,
+          "totalNumberOfPrizes": 20404,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 50.0,
+          "odds": 300.0,
+          "numberOfPrizesPending": 50886,
+          "totalNumberOfPrizes": 50886,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 30.0,
+          "odds": 250.0,
+          "numberOfPrizesPending": 60934,
+          "totalNumberOfPrizes": 60934,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 25.0,
+          "odds": 89.0,
+          "numberOfPrizesPending": 171516,
+          "totalNumberOfPrizes": 171516,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 20.0,
+          "odds": 44.0,
+          "numberOfPrizesPending": 343002,
+          "totalNumberOfPrizes": 343002,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 15.0,
+          "odds": 40.0,
+          "numberOfPrizesPending": 381236,
+          "totalNumberOfPrizes": 381236,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 10.0,
+          "odds": 19.0,
+          "numberOfPrizesPending": 800408,
+          "totalNumberOfPrizes": 800409,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 6.0,
+          "odds": 13.0,
+          "numberOfPrizesPending": 1143307,
+          "totalNumberOfPrizes": 1143307,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 5.0,
+          "odds": 10.0,
+          "numberOfPrizesPending": 1524584,
+          "totalNumberOfPrizes": 1524584,
+          "type": "Free Ticket"
+        }
+      ]
+    },
+    {
+      "name": "Lucky Bear Bucks",
+      "gameNumber": 1761,
+      "price": 10,
+      "productPage": "/scratchers/$10/lucky-bear-bucks-1761",
+      "winningOddsText": "3.42",
+      "prizeTiers": [
+        {
+          "value": 1000000.0,
+          "odds": 2000000.0,
+          "numberOfPrizesPending": 8,
+          "totalNumberOfPrizes": 8,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 10000.0,
+          "odds": 400000.0,
+          "numberOfPrizesPending": 40,
+          "totalNumberOfPrizes": 40,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 5000.0,
+          "odds": 197531.0,
+          "numberOfPrizesPending": 81,
+          "totalNumberOfPrizes": 81,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 1000.0,
+          "odds": 2674.0,
+          "numberOfPrizesPending": 5984,
+          "totalNumberOfPrizes": 5984,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 500.0,
+          "odds": 1372.0,
+          "numberOfPrizesPending": 11660,
+          "totalNumberOfPrizes": 11660,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 100.0,
+          "odds": 89.0,
+          "numberOfPrizesPending": 180038,
+          "totalNumberOfPrizes": 180039,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 50.0,
+          "odds": 100.0,
+          "numberOfPrizesPending": 160092,
+          "totalNumberOfPrizes": 160092,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 40.0,
+          "odds": 100.0,
+          "numberOfPrizesPending": 160026,
+          "totalNumberOfPrizes": 160026,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 30.0,
+          "odds": 100.0,
+          "numberOfPrizesPending": 159835,
+          "totalNumberOfPrizes": 159835,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 25.0,
+          "odds": 50.0,
+          "numberOfPrizesPending": 320014,
+          "totalNumberOfPrizes": 320016,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 20.0,
+          "odds": 20.0,
+          "numberOfPrizesPending": 800014,
+          "totalNumberOfPrizes": 800015,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 15.0,
+          "odds": 10.0,
+          "numberOfPrizesPending": 1599998,
+          "totalNumberOfPrizes": 1600000,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 10.0,
+          "odds": 25.0,
+          "numberOfPrizesPending": 639998,
+          "totalNumberOfPrizes": 640000,
+          "type": "Free Ticket"
+        },
+        {
+          "value": 10.0,
+          "odds": 25.0,
+          "numberOfPrizesPending": 639970,
+          "totalNumberOfPrizes": 639970,
+          "type": "Cash Prize"
+        }
+      ]
+    },
+    {
+      "name": "100X",
+      "gameNumber": 1762,
+      "price": 20,
+      "productPage": "/scratchers/$20/100x-1762",
+      "winningOddsText": "3.32",
+      "prizeTiers": [
+        {
+          "value": 5000000.0,
+          "odds": 3000000.0,
+          "numberOfPrizesPending": 6,
+          "totalNumberOfPrizes": 6,
+          "type": "Annuity"
+        },
+        {
+          "value": 2500.0,
+          "odds": 3986.0,
+          "numberOfPrizesPending": 4516,
+          "totalNumberOfPrizes": 4516,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 500.0,
+          "odds": 250.0,
+          "numberOfPrizesPending": 72023,
+          "totalNumberOfPrizes": 72023,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 250.0,
+          "odds": 355.0,
+          "numberOfPrizesPending": 50636,
+          "totalNumberOfPrizes": 50636,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 100.0,
+          "odds": 89.0,
+          "numberOfPrizesPending": 202519,
+          "totalNumberOfPrizes": 202519,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 75.0,
+          "odds": 60.0,
+          "numberOfPrizesPending": 300050,
+          "totalNumberOfPrizes": 300051,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 50.0,
+          "odds": 30.0,
+          "numberOfPrizesPending": 600000,
+          "totalNumberOfPrizes": 600000,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 40.0,
+          "odds": 15.0,
+          "numberOfPrizesPending": 1199996,
+          "totalNumberOfPrizes": 1200000,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 30.0,
+          "odds": 15.0,
+          "numberOfPrizesPending": 1199999,
+          "totalNumberOfPrizes": 1200000,
+          "type": "Cash Prize"
+        },
+        {
+          "value": 20.0,
+          "odds": 10.0,
+          "numberOfPrizesPending": 1800000,
+          "totalNumberOfPrizes": 1800000,
           "type": "Free Ticket"
         }
       ]
